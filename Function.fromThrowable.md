@@ -31,4 +31,4 @@
 
 ## Source
 
-[result.ts:427](https://github.com/inaiat/resultar/blob/853c336f17677f5346dd619d07004f166ff64a5f/src/result.ts#L427)
+[result.ts:427](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L427)
