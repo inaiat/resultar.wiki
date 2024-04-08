@@ -34,7 +34,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:389](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L389)
+[result.ts:395](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L395)
 
 ## Properties
 
@@ -54,7 +54,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:390](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L390)
+[result.ts:396](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L396)
 
 ***
 
@@ -64,7 +64,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:389](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L389)
+[result.ts:395](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L395)
 
 ## Accessors
 
@@ -78,7 +78,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:396](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L396)
+[result.ts:402](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L402)
 
 ***
 
@@ -92,7 +92,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:392](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L392)
+[result.ts:398](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L398)
 
 ## Methods
 
@@ -110,7 +110,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:420](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L420)
+[result.ts:426](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L426)
 
 ***
 
@@ -132,7 +132,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:400](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L400)
+[result.ts:406](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L406)
 
 ***
 
@@ -154,7 +154,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:404](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L404)
+[result.ts:410](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L410)
 
 ***
 
@@ -172,7 +172,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:412](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L412)
+[result.ts:418](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L418)
 
 ***
 
@@ -190,7 +190,7 @@ clean up resources.
 
 #### Source
 
-[result.ts:408](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L408)
+[result.ts:414](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L414)
 
 ***
 
@@ -216,4 +216,4 @@ clean up resources.
 
 #### Source
 
-[result.ts:416](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L416)
+[result.ts:422](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L422)

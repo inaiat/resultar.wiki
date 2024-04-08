@@ -2,6 +2,11 @@
 
 # Class: Result\<T, E\>
 
+A `Result` is a type that represents either success (`Ok`) or failure (`Err`).
+It is often used to replace exceptions or `null` returns.
+`Result` is often used to handle errors in a functional way.
+The `Result` type is often used to handle errors in a functional way.
+
 ## Type parameters
 
 • **T**
@@ -28,7 +33,7 @@
 
 #### Source
 
-[result.ts:133](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L133)
+[result.ts:139](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L139)
 
 ## Properties
 
@@ -42,7 +47,7 @@
 
 #### Source
 
-[result.ts:131](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L131)
+[result.ts:137](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L137)
 
 ***
 
@@ -52,7 +57,7 @@
 
 #### Source
 
-[result.ts:133](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L133)
+[result.ts:139](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L139)
 
 ***
 
@@ -66,7 +71,7 @@
 
 #### Source
 
-[result.ts:130](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L130)
+[result.ts:136](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L136)
 
 ## Methods
 
@@ -92,7 +97,7 @@ Takes a `Result<T, E>` and returns a `T` when the result is an `Ok`, otherwise i
 
 #### Source
 
-[result.ts:342](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L342)
+[result.ts:348](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L348)
 
 ***
 
@@ -119,7 +124,7 @@ otherwise it throws a custom object.
 
 #### Source
 
-[result.ts:358](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L358)
+[result.ts:364](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L364)
 
 ***
 
@@ -152,7 +157,7 @@ The function to apply to the current value
 
 #### Source
 
-[result.ts:206](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L206)
+[result.ts:212](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L212)
 
 ***
 
@@ -184,7 +189,7 @@ value
 
 #### Source
 
-[result.ts:242](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L242)
+[result.ts:248](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L248)
 
 ***
 
@@ -212,7 +217,7 @@ An async function to apply an `OK` value
 
 #### Source
 
-[result.ts:258](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L258)
+[result.ts:264](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L264)
 
 ***
 
@@ -240,7 +245,7 @@ The function that will be called to clean up the resources
 
 #### Source
 
-[result.ts:325](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L325)
+[result.ts:331](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L331)
 
 ***
 
@@ -262,7 +267,7 @@ Used to check if a `Result` is an `Err`
 
 #### Source
 
-[result.ts:157](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L157)
+[result.ts:163](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L163)
 
 ***
 
@@ -284,7 +289,7 @@ Used to check if a `Result` is an `OK`
 
 #### Source
 
-[result.ts:148](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L148)
+[result.ts:154](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L154)
 
 ***
 
@@ -316,7 +321,7 @@ the result of applying `f` or an `Err` untouched
 
 #### Source
 
-[result.ts:169](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L169)
+[result.ts:175](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L175)
 
 ***
 
@@ -344,7 +349,7 @@ handling an error.
 
 #### Source
 
-[result.ts:188](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L188)
+[result.ts:194](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L194)
 
 ***
 
@@ -377,7 +382,7 @@ with `match` both functions must have the same return type.
 
 #### Source
 
-[result.ts:293](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L293)
+[result.ts:299](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L299)
 
 ***
 
@@ -406,7 +411,7 @@ untouched.
 
 #### Source
 
-[result.ts:224](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L224)
+[result.ts:230](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L230)
 
 ***
 
@@ -420,7 +425,7 @@ untouched.
 
 #### Source
 
-[result.ts:366](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L366)
+[result.ts:372](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L372)
 
 ***
 
@@ -444,7 +449,7 @@ the result of applying `f` or an `Err` untouched
 
 #### Source
 
-[result.ts:307](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L307)
+[result.ts:313](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L313)
 
 ***
 
@@ -472,7 +477,7 @@ Unwrap the `Ok` value, or return the default if there is an `Err`
 
 #### Source
 
-[result.ts:271](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L271)
+[result.ts:277](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L277)
 
 ***
 
@@ -496,7 +501,7 @@ Unwrap the `Ok` value, or return the default if there is an `Err`
 
 ##### Source
 
-[result.ts:106](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L106)
+[result.ts:112](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L112)
 
 #### combine(resultList)
 
@@ -516,7 +521,7 @@ Unwrap the `Ok` value, or return the default if there is an `Err`
 
 ##### Source
 
-[result.ts:109](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L109)
+[result.ts:115](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L115)
 
 ***
 
@@ -540,7 +545,7 @@ Unwrap the `Ok` value, or return the default if there is an `Err`
 
 ##### Source
 
-[result.ts:118](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L118)
+[result.ts:124](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L124)
 
 #### combineWithAllErrors(resultList)
 
@@ -560,7 +565,7 @@ Unwrap the `Ok` value, or return the default if there is an `Err`
 
 ##### Source
 
-[result.ts:121](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L121)
+[result.ts:127](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L127)
 
 ***
 
@@ -584,7 +589,7 @@ Unwrap the `Ok` value, or return the default if there is an `Err`
 
 #### Source
 
-[result.ts:102](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L102)
+[result.ts:108](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L108)
 
 ***
 
@@ -626,7 +631,7 @@ when an error is thrown, this will wrap the error result if provided
 
 #### Source
 
-[result.ts:80](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L80)
+[result.ts:86](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L86)
 
 ***
 
@@ -650,4 +655,4 @@ when an error is thrown, this will wrap the error result if provided
 
 #### Source
 
-[result.ts:98](https://github.com/inaiat/resultar/blob/9fe5c14dd11608079bbd131479263cb8a1dea64b/src/result.ts#L98)
+[result.ts:104](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result.ts#L104)
