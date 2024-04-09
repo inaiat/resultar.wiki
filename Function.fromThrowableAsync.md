@@ -33,4 +33,4 @@
 
 ## Source
 
-[result-async.ts:173](https://github.com/inaiat/resultar/blob/71dedf2aebf2609f866ace35eb59d8cec8b08655/src/result-async.ts#L173)
+[result-async.ts:278](https://github.com/inaiat/resultar/blob/c2279236936f1c27556aa707d729f7cf991781b4/src/result-async.ts#L278)
