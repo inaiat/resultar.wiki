@@ -2,14 +2,8 @@
 
 ## Classes
 
-- [DisposableResult](../wiki/Class.DisposableResult)
 - [Result](../wiki/Class.Result)
 - [ResultAsync](../wiki/Class.ResultAsync)
-
-## Type Aliases
-
-- [CombineResultAsyncs](../wiki/Type.CombineResultAsyncs)
-- [CombineResultsWithAllErrorsArrayAsync](../wiki/Type.CombineResultsWithAllErrorsArrayAsync)
 
 ## Functions
 
