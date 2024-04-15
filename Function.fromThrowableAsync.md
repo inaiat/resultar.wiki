@@ -4,6 +4,9 @@
 
 > **fromThrowableAsync**\<`A`, `T`, `E`\>(`fn`, `errorFn`?): (...`args`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
+Wraps a async function with a try catch, creating a new function with the same
+arguments but returning `Ok` if successful, `Err` if the function throws
+
 ## Type parameters
 
 • **A** extends readonly `any`[]
@@ -16,11 +19,17 @@
 
 • **fn**
 
+function to wrap with ok on success or err on failure
+
 • **errorFn?**
+
+when an error is thrown, this will wrap the error result if provided
 
 ## Returns
 
 `Function`
+
+a new function that returns a `ResultAsync`
 
 > ### Parameters
 >
@@ -33,4 +42,4 @@
 
 ## Source
 
-[result-async.ts:282](https://github.com/inaiat/resultar/blob/d3c9909935d9336f9c9848a07af4255c795a0915/src/result-async.ts#L282)
+[result-async.ts:323](https://github.com/inaiat/resultar/blob/33e0a1c9ea9e88bca15bf7c58b130a05bdd0f367/src/result-async.ts#L323)

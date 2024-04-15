@@ -4,6 +4,9 @@
 
 > **fromThrowable**\<`Fn`, `E`\>(`fn`, `errorFn`?): (...`args`) => [`Result`](../wiki/Class.Result)\<`ReturnType`\<`Fn`\>, `E`\>
 
+Wraps a function with a try catch, creating a new function with the same
+arguments but returning `Ok` if successful, `Err` if the function throws
+
 ## Type parameters
 
 • **Fn** extends (...`args`) => `unknown`
@@ -14,7 +17,11 @@
 
 • **fn**: `Fn`
 
+function to wrap with ok on success or err on failure
+
 • **errorFn?**
+
+when an error is thrown, this will wrap the error result if provided
 
 ## Returns
 
@@ -31,4 +38,4 @@
 
 ## Source
 
-[result.ts:433](https://github.com/inaiat/resultar/blob/d3c9909935d9336f9c9848a07af4255c795a0915/src/result.ts#L433)
+[result.ts:431](https://github.com/inaiat/resultar/blob/33e0a1c9ea9e88bca15bf7c58b130a05bdd0f367/src/result.ts#L431)
