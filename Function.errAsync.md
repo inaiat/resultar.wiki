@@ -20,4 +20,4 @@
 
 ## Source
 
-[result-async.ts:339](https://github.com/inaiat/resultar/blob/5ff7533a7863932285bc34c81bdfb547294d3726/src/result-async.ts#L339)
+[result-async.ts:339](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L339)
