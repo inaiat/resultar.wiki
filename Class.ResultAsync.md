@@ -28,7 +28,7 @@
 
 #### Source
 
-[result-async.ts:199](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L199)
+[result-async.ts:199](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L199)
 
 ## Properties
 
@@ -38,7 +38,7 @@
 
 #### Source
 
-[result-async.ts:197](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L197)
+[result-async.ts:197](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L197)
 
 ## Methods
 
@@ -62,7 +62,7 @@
 
 ##### Source
 
-[result-async.ts:234](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L234)
+[result-async.ts:234](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L234)
 
 #### andThen(f)
 
@@ -82,7 +82,7 @@
 
 ##### Source
 
-[result-async.ts:237](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L237)
+[result-async.ts:237](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L237)
 
 #### andThen(f)
 
@@ -104,7 +104,7 @@
 
 ##### Source
 
-[result-async.ts:240](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L240)
+[result-async.ts:240](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L240)
 
 ***
 
@@ -122,7 +122,7 @@
 
 #### Source
 
-[result-async.ts:317](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L317)
+[result-async.ts:317](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L317)
 
 ***
 
@@ -176,7 +176,7 @@
 
 #### Source
 
-[result-async.ts:255](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L255)
+[result-async.ts:255](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L255)
 
 ***
 
@@ -198,7 +198,7 @@
 
 #### Source
 
-[result-async.ts:220](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L220)
+[result-async.ts:220](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L220)
 
 ***
 
@@ -220,7 +220,7 @@
 
 #### Source
 
-[result-async.ts:210](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L210)
+[result-async.ts:210](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L210)
 
 ***
 
@@ -244,7 +244,7 @@
 
 #### Source
 
-[result-async.ts:291](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L291)
+[result-async.ts:291](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L291)
 
 ***
 
@@ -268,7 +268,7 @@
 
 ##### Source
 
-[result-async.ts:272](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L272)
+[result-async.ts:272](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L272)
 
 #### orElse(f)
 
@@ -288,7 +288,7 @@
 
 ##### Source
 
-[result-async.ts:275](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L275)
+[result-async.ts:275](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L275)
 
 #### orElse(f)
 
@@ -310,7 +310,7 @@
 
 ##### Source
 
-[result-async.ts:278](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L278)
+[result-async.ts:278](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L278)
 
 ***
 
@@ -326,7 +326,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Source
 
-[result-async.ts:334](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L334)
+[result-async.ts:334](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L334)
 
 ***
 
@@ -344,7 +344,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Source
 
-[result-async.ts:299](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L299)
+[result-async.ts:299](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L299)
 
 ***
 
@@ -374,7 +374,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Source
 
-[result-async.ts:203](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L203)
+[result-async.ts:203](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L203)
 
 ***
 
@@ -396,7 +396,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Source
 
-[result-async.ts:295](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L295)
+[result-async.ts:295](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L295)
 
 ***
 
@@ -420,7 +420,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 ##### Source
 
-[result-async.ts:146](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L146)
+[result-async.ts:146](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L146)
 
 #### combine(asyncResultList)
 
@@ -440,7 +440,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 ##### Source
 
-[result-async.ts:149](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L149)
+[result-async.ts:149](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L149)
 
 ***
 
@@ -464,7 +464,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 ##### Source
 
-[result-async.ts:158](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L158)
+[result-async.ts:158](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L158)
 
 #### combineWithAllErrors(asyncResultList)
 
@@ -484,7 +484,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 ##### Source
 
-[result-async.ts:161](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L161)
+[result-async.ts:161](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L161)
 
 ***
 
@@ -508,7 +508,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Source
 
-[result-async.ts:125](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L125)
+[result-async.ts:125](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L125)
 
 ***
 
@@ -534,7 +534,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Source
 
-[result-async.ts:137](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L137)
+[result-async.ts:137](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L137)
 
 ***
 
@@ -558,7 +558,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Source
 
-[result-async.ts:129](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L129)
+[result-async.ts:129](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L129)
 
 ***
 
@@ -604,7 +604,7 @@ a new function that returns a `ResultAsync`
 
 #### Source
 
-[result-async.ts:180](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L180)
+[result-async.ts:180](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L180)
 
 ***
 
@@ -628,4 +628,4 @@ a new function that returns a `ResultAsync`
 
 #### Source
 
-[result-async.ts:121](https://github.com/inaiat/resultar/blob/c5e967cc8f8dd1ed227f8c2d91dfcd6e88d67ee0/src/result-async.ts#L121)
+[result-async.ts:121](https://github.com/inaiat/resultar/blob/f169f40a43f9a6cc8aa957d7efed0ffeeb87bb96/src/result-async.ts#L121)
