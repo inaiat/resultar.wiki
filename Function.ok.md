@@ -20,4 +20,4 @@
 
 ## Source
 
-[result.ts:446](https://github.com/inaiat/resultar/blob/9d146d1eb0e64913b0cbe14edb802b84ec73ef9b/src/result.ts#L446)
+[result.ts:462](https://github.com/inaiat/resultar/blob/50293e022446aa121f8771839cb36fd39cc87ec5/src/result.ts#L462)
