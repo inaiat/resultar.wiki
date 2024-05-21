@@ -9,7 +9,7 @@ arguments but returning `Ok` if successful, `Err` if the function throws
 
 ## Type parameters
 
-• **A** extends readonly `any`[]
+• **A** *extends* readonly `any`[]
 
 • **T**
 
@@ -31,15 +31,14 @@ when an error is thrown, this will wrap the error result if provided
 
 a new function that returns a `ResultAsync`
 
-> ### Parameters
->
-> • ...**args**: `A`
->
-> ### Returns
->
-> [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
->
+### Parameters
+
+• ...**args**: `A`
+
+### Returns
+
+[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
 ## Source
 
-[result-async.ts:367](https://github.com/inaiat/resultar/blob/50293e022446aa121f8771839cb36fd39cc87ec5/src/result-async.ts#L367)
+[result-async.ts:393](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L393)
