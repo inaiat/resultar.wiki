@@ -34,7 +34,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 ### Source
 
-[result.ts:486](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result.ts#L486)
+[result.ts:485](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result.ts#L485)
 
 ## safeTry(body)
 
@@ -68,4 +68,4 @@ The first occurence of either an yielded Err or a returned Result.
 
 ### Source
 
-[result.ts:502](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result.ts#L502)
+[result.ts:501](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result.ts#L501)

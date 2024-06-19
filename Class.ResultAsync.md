@@ -28,7 +28,7 @@
 
 #### Source
 
-[result-async.ts:199](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L199)
+[result-async.ts:189](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L189)
 
 ## Properties
 
@@ -38,7 +38,7 @@
 
 #### Source
 
-[result-async.ts:197](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L197)
+[result-async.ts:187](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L187)
 
 ## Methods
 
@@ -62,7 +62,7 @@
 
 ##### Source
 
-[result-async.ts:234](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L234)
+[result-async.ts:224](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L224)
 
 #### andThen(f)
 
@@ -82,7 +82,7 @@
 
 ##### Source
 
-[result-async.ts:237](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L237)
+[result-async.ts:227](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L227)
 
 #### andThen(f)
 
@@ -104,7 +104,7 @@
 
 ##### Source
 
-[result-async.ts:240](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L240)
+[result-async.ts:230](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L230)
 
 ***
 
@@ -122,7 +122,7 @@
 
 #### Source
 
-[result-async.ts:370](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L370)
+[result-async.ts:363](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L363)
 
 ***
 
@@ -176,7 +176,7 @@
 
 #### Source
 
-[result-async.ts:255](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L255)
+[result-async.ts:247](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L247)
 
 ***
 
@@ -201,7 +201,7 @@ The function to call if the result is `Ok`
 
 #### Source
 
-[result-async.ts:305](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L305)
+[result-async.ts:298](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L298)
 
 ***
 
@@ -223,7 +223,7 @@ The function to call if the result is `Ok`
 
 #### Source
 
-[result-async.ts:220](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L220)
+[result-async.ts:210](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L210)
 
 ***
 
@@ -245,7 +245,7 @@ The function to call if the result is `Ok`
 
 #### Source
 
-[result-async.ts:210](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L210)
+[result-async.ts:200](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L200)
 
 ***
 
@@ -269,7 +269,7 @@ The function to call if the result is `Ok`
 
 #### Source
 
-[result-async.ts:291](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L291)
+[result-async.ts:284](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L284)
 
 ***
 
@@ -293,7 +293,7 @@ The function to call if the result is `Ok`
 
 ##### Source
 
-[result-async.ts:272](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L272)
+[result-async.ts:263](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L263)
 
 #### orElse(f)
 
@@ -313,7 +313,7 @@ The function to call if the result is `Ok`
 
 ##### Source
 
-[result-async.ts:275](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L275)
+[result-async.ts:266](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L266)
 
 #### orElse(f)
 
@@ -335,7 +335,7 @@ The function to call if the result is `Ok`
 
 ##### Source
 
-[result-async.ts:278](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L278)
+[result-async.ts:269](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L269)
 
 ***
 
@@ -351,7 +351,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Source
 
-[result-async.ts:387](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L387)
+[result-async.ts:381](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L381)
 
 ***
 
@@ -376,7 +376,7 @@ The function to call if the result is `Ok`
 
 #### Source
 
-[result-async.ts:331](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L331)
+[result-async.ts:324](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L324)
 
 ***
 
@@ -407,7 +407,7 @@ The function to call if the result is `Err`
 
 #### Source
 
-[result-async.ts:354](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L354)
+[result-async.ts:347](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L347)
 
 ***
 
@@ -437,7 +437,7 @@ The function to call if the result is `Err`
 
 #### Source
 
-[result-async.ts:203](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L203)
+[result-async.ts:193](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L193)
 
 ***
 
@@ -459,7 +459,7 @@ The function to call if the result is `Err`
 
 #### Source
 
-[result-async.ts:295](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L295)
+[result-async.ts:288](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L288)
 
 ***
 
@@ -483,7 +483,7 @@ The function to call if the result is `Err`
 
 ##### Source
 
-[result-async.ts:146](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L146)
+[result-async.ts:134](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L134)
 
 #### combine(asyncResultList)
 
@@ -503,7 +503,7 @@ The function to call if the result is `Err`
 
 ##### Source
 
-[result-async.ts:149](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L149)
+[result-async.ts:137](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L137)
 
 ***
 
@@ -527,7 +527,7 @@ The function to call if the result is `Err`
 
 ##### Source
 
-[result-async.ts:158](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L158)
+[result-async.ts:146](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L146)
 
 #### combineWithAllErrors(asyncResultList)
 
@@ -547,7 +547,7 @@ The function to call if the result is `Err`
 
 ##### Source
 
-[result-async.ts:161](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L161)
+[result-async.ts:149](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L149)
 
 ***
 
@@ -571,7 +571,7 @@ The function to call if the result is `Err`
 
 #### Source
 
-[result-async.ts:125](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L125)
+[result-async.ts:113](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L113)
 
 ***
 
@@ -597,7 +597,7 @@ The function to call if the result is `Err`
 
 #### Source
 
-[result-async.ts:137](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L137)
+[result-async.ts:125](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L125)
 
 ***
 
@@ -621,7 +621,7 @@ The function to call if the result is `Err`
 
 #### Source
 
-[result-async.ts:129](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L129)
+[result-async.ts:117](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L117)
 
 ***
 
@@ -666,7 +666,7 @@ a new function that returns a `ResultAsync`
 
 #### Source
 
-[result-async.ts:180](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L180)
+[result-async.ts:169](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L169)
 
 ***
 
@@ -690,4 +690,4 @@ a new function that returns a `ResultAsync`
 
 #### Source
 
-[result-async.ts:121](https://github.com/inaiat/resultar/blob/05e544d9f7557435922ee406d0e6b43b252b7c31/src/result-async.ts#L121)
+[result-async.ts:109](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L109)
