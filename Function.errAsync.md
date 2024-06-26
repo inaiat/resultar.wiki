@@ -4,7 +4,7 @@
 
 > **errAsync**\<`T`, `E`\>(`error`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-## Type parameters
+## Type Parameters
 
 • **T** = `never`
 
@@ -18,6 +18,6 @@
 
 [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-## Source
+## Defined in
 
-[result-async.ts:387](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L387)
+[result-async.ts:387](https://github.com/inaiat/resultar/blob/c8c96d42f930b148cb629f15590423b23ac01821/src/result-async.ts#L387)

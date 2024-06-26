@@ -11,7 +11,7 @@ This function, in combination with `Result.safeUnwrap()`, is intended to emulate
 Rust's ? operator.
 See `/tests/safeTry.test.ts` for examples.
 
-## Type parameters
+## Type Parameters
 
 • **T**
 
@@ -30,6 +30,6 @@ Rust's `result?` expression.
 
 The first occurence of either an yielded Err or a returned `ResultAsync`.
 
-## Source
+## Defined in
 
-[result-async.ts:403](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L403)
+[result-async.ts:403](https://github.com/inaiat/resultar/blob/c8c96d42f930b148cb629f15590423b23ac01821/src/result-async.ts#L403)

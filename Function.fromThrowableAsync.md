@@ -7,7 +7,7 @@
 Wraps a async function with a try catch, creating a new function with the same
 arguments but returning `Ok` if successful, `Err` if the function throws
 
-## Type parameters
+## Type Parameters
 
 • **A** *extends* readonly `any`[]
 
@@ -39,6 +39,6 @@ a new function that returns a `ResultAsync`
 
 [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-## Source
+## Defined in
 
-[result-async.ts:389](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result-async.ts#L389)
+[result-async.ts:389](https://github.com/inaiat/resultar/blob/c8c96d42f930b148cb629f15590423b23ac01821/src/result-async.ts#L389)

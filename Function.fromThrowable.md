@@ -7,7 +7,7 @@
 Wraps a function with a try catch, creating a new function with the same
 arguments but returning `Ok` if successful, `Err` if the function throws
 
-## Type parameters
+## Type Parameters
 
 • **Fn** *extends* (...`args`) => `unknown`
 
@@ -35,6 +35,6 @@ when an error is thrown, this will wrap the error result if provided
 
 [`Result`](../wiki/Class.Result)\<`ReturnType`\<`Fn`\>, `E`\>
 
-## Source
+## Defined in
 
-[result.ts:471](https://github.com/inaiat/resultar/blob/ccf540ad8d625dbc0db78e03ed51278113d8c446/src/result.ts#L471)
+[result.ts:471](https://github.com/inaiat/resultar/blob/c8c96d42f930b148cb629f15590423b23ac01821/src/result.ts#L471)
