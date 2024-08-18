@@ -32,4 +32,4 @@ The first occurence of either an yielded Err or a returned `ResultAsync`.
 
 ## Defined in
 
-[result-async.ts:403](https://github.com/inaiat/resultar/blob/c8c96d42f930b148cb629f15590423b23ac01821/src/result-async.ts#L403)
+[result-async.ts:443](https://github.com/inaiat/resultar/blob/dacb8489735ff9fa0e69daaf8945115a430e2004/src/result-async.ts#L443)

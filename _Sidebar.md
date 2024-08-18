@@ -17,3 +17,5 @@
 - [okAsync](../wiki/Function.okAsync)
 - [safeTry](../wiki/Function.safeTry)
 - [safeTryAsync](../wiki/Function.safeTryAsync)
+- [unit](../wiki/Function.unit)
+- [unitAsync](../wiki/Function.unitAsync)
