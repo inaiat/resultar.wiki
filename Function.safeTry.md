@@ -34,11 +34,33 @@ The first occurence of either an yielded Err or a returned Result.
 
 ### Defined in
 
-[result.ts:500](https://github.com/inaiat/resultar/blob/dacb8489735ff9fa0e69daaf8945115a430e2004/src/result.ts#L500)
+[result.ts:497](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result.ts#L497)
 
 ## safeTry(body)
 
-> **safeTry**\<`T`, `E`\>(`body`): `Promise`\<[`Result`](../wiki/Class.Result)\<`T`, `E`\>\>
+> **safeTry**\<`YieldErr`, `GeneratorReturnResult`\>(`body`): [`Result`](../wiki/Class.Result)\<`InferOkTypes`\<`GeneratorReturnResult`\>, `InferErrTypes`\<`YieldErr`\> \| `InferErrTypes`\<`GeneratorReturnResult`\>\>
+
+### Type Parameters
+
+• **YieldErr** *extends* [`Result`](../wiki/Class.Result)\<`never`, `unknown`\>
+
+• **GeneratorReturnResult** *extends* [`Result`](../wiki/Class.Result)\<`unknown`, `unknown`\>
+
+### Parameters
+
+• **body**
+
+### Returns
+
+[`Result`](../wiki/Class.Result)\<`InferOkTypes`\<`GeneratorReturnResult`\>, `InferErrTypes`\<`YieldErr`\> \| `InferErrTypes`\<`GeneratorReturnResult`\>\>
+
+### Defined in
+
+[result.ts:498](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result.ts#L498)
+
+## safeTry(body)
+
+> **safeTry**\<`T`, `E`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.
@@ -62,10 +84,32 @@ What is evaluated. In body, `yield* result.safeUnwrap()` and
 
 ### Returns
 
-`Promise`\<[`Result`](../wiki/Class.Result)\<`T`, `E`\>\>
+[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
 The first occurence of either an yielded Err or a returned Result.
 
 ### Defined in
 
-[result.ts:516](https://github.com/inaiat/resultar/blob/dacb8489735ff9fa0e69daaf8945115a430e2004/src/result.ts#L516)
+[result.ts:520](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result.ts#L520)
+
+## safeTry(body)
+
+> **safeTry**\<`YieldErr`, `GeneratorReturnResult`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`InferOkTypes`\<`GeneratorReturnResult`\>, `InferErrTypes`\<`YieldErr`\> \| `InferErrTypes`\<`GeneratorReturnResult`\>\>
+
+### Type Parameters
+
+• **YieldErr** *extends* [`Result`](../wiki/Class.Result)\<`never`, `unknown`\>
+
+• **GeneratorReturnResult** *extends* [`Result`](../wiki/Class.Result)\<`unknown`, `unknown`\>
+
+### Parameters
+
+• **body**
+
+### Returns
+
+[`ResultAsync`](../wiki/Class.ResultAsync)\<`InferOkTypes`\<`GeneratorReturnResult`\>, `InferErrTypes`\<`YieldErr`\> \| `InferErrTypes`\<`GeneratorReturnResult`\>\>
+
+### Defined in
+
+[result.ts:523](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result.ts#L523)

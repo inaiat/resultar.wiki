@@ -1,15 +1,8 @@
 [resultar](../wiki/Home) / safeTryAsync
 
-# Function: safeTryAsync()
+# Function: ~~safeTryAsync()~~
 
 > **safeTryAsync**\<`T`, `E`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
-
-Evaluates the given generator to a Result returned or an Err yielded from it,
-whichever comes first.
-
-This function, in combination with `Result.safeUnwrap()`, is intended to emulate
-Rust's ? operator.
-See `/tests/safeTry.test.ts` for examples.
 
 ## Type Parameters
 
@@ -21,15 +14,20 @@ See `/tests/safeTry.test.ts` for examples.
 
 • **body**
 
-What is evaluated. In body, `yield* result.safeUnwrap()` works as
-Rust's `result?` expression.
-
 ## Returns
 
 [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-The first occurence of either an yielded Err or a returned `ResultAsync`.
+## Deprecated
+
+Use `safeTry` instead.
+
+## See
+
+`safeTry`
+
+This will be removed in the next major version.
 
 ## Defined in
 
-[result-async.ts:443](https://github.com/inaiat/resultar/blob/dacb8489735ff9fa0e69daaf8945115a430e2004/src/result-async.ts#L443)
+[result-async.ts:352](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L352)

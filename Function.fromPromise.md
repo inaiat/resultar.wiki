@@ -31,4 +31,4 @@ A ResultAsync instance with the given promise and error type E.
 
 ## Defined in
 
-[result-async.ts:427](https://github.com/inaiat/resultar/blob/dacb8489735ff9fa0e69daaf8945115a430e2004/src/result-async.ts#L427)
+[result-async.ts:368](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L368)
