@@ -31,7 +31,7 @@ This is a union of `Result` and `PromiseLike<Result>`
 
 #### Defined in
 
-[result-async.ts:149](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L149)
+[result-async.ts:150](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L150)
 
 ## Methods
 
@@ -55,7 +55,7 @@ This is a union of `Result` and `PromiseLike<Result>`
 
 ##### Defined in
 
-[result-async.ts:184](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L184)
+[result-async.ts:185](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L185)
 
 #### andThen(f)
 
@@ -75,7 +75,7 @@ This is a union of `Result` and `PromiseLike<Result>`
 
 ##### Defined in
 
-[result-async.ts:187](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L187)
+[result-async.ts:188](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L188)
 
 #### andThen(f)
 
@@ -97,7 +97,7 @@ This is a union of `Result` and `PromiseLike<Result>`
 
 ##### Defined in
 
-[result-async.ts:190](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L190)
+[result-async.ts:191](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L191)
 
 ***
 
@@ -115,7 +115,7 @@ This is a union of `Result` and `PromiseLike<Result>`
 
 #### Defined in
 
-[result-async.ts:323](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L323)
+[result-async.ts:328](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L328)
 
 ***
 
@@ -169,7 +169,7 @@ This is a union of `Result` and `PromiseLike<Result>`
 
 #### Defined in
 
-[result-async.ts:207](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L207)
+[result-async.ts:208](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L208)
 
 ***
 
@@ -194,7 +194,7 @@ The function to call if the result is `Ok`
 
 #### Defined in
 
-[result-async.ts:258](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L258)
+[result-async.ts:263](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L263)
 
 ***
 
@@ -216,7 +216,7 @@ The function to call if the result is `Ok`
 
 #### Defined in
 
-[result-async.ts:170](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L170)
+[result-async.ts:171](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L171)
 
 ***
 
@@ -238,7 +238,7 @@ The function to call if the result is `Ok`
 
 #### Defined in
 
-[result-async.ts:160](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L160)
+[result-async.ts:161](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L161)
 
 ***
 
@@ -264,7 +264,7 @@ The function to call if the result is `Ok`
 
 #### Defined in
 
-[result-async.ts:244](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L244)
+[result-async.ts:249](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L249)
 
 ***
 
@@ -288,7 +288,7 @@ The function to call if the result is `Ok`
 
 ##### Defined in
 
-[result-async.ts:223](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L223)
+[result-async.ts:228](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L228)
 
 #### orElse(f)
 
@@ -308,7 +308,7 @@ The function to call if the result is `Ok`
 
 ##### Defined in
 
-[result-async.ts:226](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L226)
+[result-async.ts:231](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L231)
 
 #### orElse(f)
 
@@ -330,7 +330,7 @@ The function to call if the result is `Ok`
 
 ##### Defined in
 
-[result-async.ts:229](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L229)
+[result-async.ts:234](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L234)
 
 ***
 
@@ -346,7 +346,7 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 #### Defined in
 
-[result-async.ts:341](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L341)
+[result-async.ts:346](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L346)
 
 ***
 
@@ -371,7 +371,7 @@ The function to call if the result is `Ok`
 
 #### Defined in
 
-[result-async.ts:284](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L284)
+[result-async.ts:289](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L289)
 
 ***
 
@@ -402,7 +402,7 @@ The function to call if the result is `Err`
 
 #### Defined in
 
-[result-async.ts:307](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L307)
+[result-async.ts:312](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L312)
 
 ***
 
@@ -436,7 +436,7 @@ A Promise for the completion of which ever callback is executed.
 
 #### Defined in
 
-[result-async.ts:153](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L153)
+[result-async.ts:154](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L154)
 
 ***
 
@@ -458,7 +458,7 @@ A Promise for the completion of which ever callback is executed.
 
 #### Defined in
 
-[result-async.ts:248](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L248)
+[result-async.ts:253](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L253)
 
 ***
 
@@ -482,7 +482,7 @@ A Promise for the completion of which ever callback is executed.
 
 ##### Defined in
 
-[result-async.ts:94](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L94)
+[result-async.ts:95](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L95)
 
 #### combine(asyncResultList)
 
@@ -502,7 +502,7 @@ A Promise for the completion of which ever callback is executed.
 
 ##### Defined in
 
-[result-async.ts:97](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L97)
+[result-async.ts:98](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L98)
 
 ***
 
@@ -526,7 +526,7 @@ A Promise for the completion of which ever callback is executed.
 
 ##### Defined in
 
-[result-async.ts:106](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L106)
+[result-async.ts:107](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L107)
 
 #### combineWithAllErrors(asyncResultList)
 
@@ -546,7 +546,7 @@ A Promise for the completion of which ever callback is executed.
 
 ##### Defined in
 
-[result-async.ts:109](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L109)
+[result-async.ts:110](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L110)
 
 ***
 
@@ -576,7 +576,7 @@ A ResultAsync instance with the given error and value type T.
 
 #### Defined in
 
-[result-async.ts:58](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L58)
+[result-async.ts:59](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L59)
 
 ***
 
@@ -611,7 +611,7 @@ A ResultAsync instance with the given promise and error type E.
 
 #### Defined in
 
-[result-async.ts:85](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L85)
+[result-async.ts:86](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L86)
 
 ***
 
@@ -642,7 +642,7 @@ A ResultAsync instance with the given promise and error type E.
 
 #### Defined in
 
-[result-async.ts:69](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L69)
+[result-async.ts:70](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L70)
 
 ***
 
@@ -687,7 +687,7 @@ a new function that returns a `ResultAsync`
 
 #### Defined in
 
-[result-async.ts:129](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L129)
+[result-async.ts:130](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L130)
 
 ***
 
@@ -717,7 +717,7 @@ A ResultAsync instance with the given value and error type E.
 
 #### Defined in
 
-[result-async.ts:39](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L39)
+[result-async.ts:40](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L40)
 
 ***
 
@@ -739,4 +739,4 @@ A ResultAsync instance with undefined as the value type and E as the error type.
 
 #### Defined in
 
-[result-async.ts:48](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L48)
+[result-async.ts:49](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L49)

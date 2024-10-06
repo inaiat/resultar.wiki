@@ -34,7 +34,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 ### Defined in
 
-[result.ts:497](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result.ts#L497)
+[result.ts:502](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result.ts#L502)
 
 ## safeTry(body)
 
@@ -56,7 +56,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 ### Defined in
 
-[result.ts:498](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result.ts#L498)
+[result.ts:503](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result.ts#L503)
 
 ## safeTry(body)
 
@@ -90,7 +90,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 ### Defined in
 
-[result.ts:520](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result.ts#L520)
+[result.ts:525](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result.ts#L525)
 
 ## safeTry(body)
 
@@ -112,4 +112,4 @@ The first occurence of either an yielded Err or a returned Result.
 
 ### Defined in
 
-[result.ts:523](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result.ts#L523)
+[result.ts:528](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result.ts#L528)

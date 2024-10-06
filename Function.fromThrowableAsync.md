@@ -41,4 +41,4 @@ a new function that returns a `ResultAsync`
 
 ## Defined in
 
-[result-async.ts:370](https://github.com/inaiat/resultar/blob/6a27262b51ff7c861bc70ad0a00f4c04ad2b262c/src/result-async.ts#L370)
+[result-async.ts:377](https://github.com/inaiat/resultar/blob/5f0c68b6c2f8089b0b1790ca6fd0910ef436295c/src/result-async.ts#L377)
