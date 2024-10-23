@@ -26,4 +26,4 @@ A new `Result` instance with the provided value.
 
 ## Defined in
 
-[result.ts:550](https://github.com/inaiat/resultar/blob/96c3a320cb529dfb9320e788fa63f3263a00ecec/src/result.ts#L550)
+[result.ts:569](https://github.com/inaiat/resultar/blob/1a552f211f69956d0e4749aa75c1f0e3c68234bb/src/result.ts#L569)

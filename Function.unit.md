@@ -18,4 +18,4 @@ A new `Result` instance with an undefined value.
 
 ## Defined in
 
-[result.ts:553](https://github.com/inaiat/resultar/blob/96c3a320cb529dfb9320e788fa63f3263a00ecec/src/result.ts#L553)
+[result.ts:572](https://github.com/inaiat/resultar/blob/1a552f211f69956d0e4749aa75c1f0e3c68234bb/src/result.ts#L572)
