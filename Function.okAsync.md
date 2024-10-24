@@ -26,4 +26,4 @@ A ResultAsync instance with the given value and error type E.
 
 ## Defined in
 
-[result-async.ts:386](https://github.com/inaiat/resultar/blob/1a552f211f69956d0e4749aa75c1f0e3c68234bb/src/result-async.ts#L386)
+[result-async.ts:395](https://github.com/inaiat/resultar/blob/87e79a51f089d794dd7f01ad28617b699bdfc3c5/src/result-async.ts#L395)

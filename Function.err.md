@@ -20,4 +20,4 @@
 
 ## Defined in
 
-[result.ts:570](https://github.com/inaiat/resultar/blob/1a552f211f69956d0e4749aa75c1f0e3c68234bb/src/result.ts#L570)
+[result.ts:570](https://github.com/inaiat/resultar/blob/87e79a51f089d794dd7f01ad28617b699bdfc3c5/src/result.ts#L570)

@@ -37,4 +37,4 @@ when an error is thrown, this will wrap the error result if provided
 
 ## Defined in
 
-[result.ts:571](https://github.com/inaiat/resultar/blob/1a552f211f69956d0e4749aa75c1f0e3c68234bb/src/result.ts#L571)
+[result.ts:571](https://github.com/inaiat/resultar/blob/87e79a51f089d794dd7f01ad28617b699bdfc3c5/src/result.ts#L571)
