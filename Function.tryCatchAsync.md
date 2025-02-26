@@ -4,7 +4,7 @@
 
 > **tryCatchAsync**\<`T`, `E`\>(`fn`, `errorFn`?): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-Defined in: [result-async.ts:468](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result-async.ts#L468)
+Defined in: [result-async.ts:468](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result-async.ts#L468)
 
 Creates a ResultAsync from a Promise, catching any errors that occur during its execution.
 

@@ -4,7 +4,7 @@
 
 > **unit**\<`E`\>(): [`Result`](../wiki/Class.Result)\<`undefined`, `E`\>
 
-Defined in: [result.ts:621](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L621)
+Defined in: [result.ts:621](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L621)
 
 Creates a new `Result` instance representing a successful operation with an undefined value.
 

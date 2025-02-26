@@ -4,7 +4,7 @@
 
 > **ok**\<`T`, `E`\>(`value`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:618](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L618)
+Defined in: [result.ts:618](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L618)
 
 Creates a new `Result` instance representing a successful operation.
 

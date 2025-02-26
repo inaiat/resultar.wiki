@@ -2,7 +2,7 @@
 
 # Class: Result\<T, E\>
 
-Defined in: [result.ts:76](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L76)
+Defined in: [result.ts:76](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L76)
 
 A `Result` is a type that represents either success (`Ok`) or failure (`Err`).
 It is often used to replace exceptions or `null` returns.
@@ -25,7 +25,7 @@ The `Result` type is often used to handle errors in a functional way.
 
 > `readonly` **error**: `E`
 
-Defined in: [result.ts:186](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L186)
+Defined in: [result.ts:186](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L186)
 
 #### Implementation of
 
@@ -37,7 +37,7 @@ Defined in: [result.ts:186](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > `readonly` **value**: `T`
 
-Defined in: [result.ts:185](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L185)
+Defined in: [result.ts:185](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L185)
 
 #### Implementation of
 
@@ -49,7 +49,7 @@ Defined in: [result.ts:185](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > **\_unsafeUnwrap**(`config`?): `T`
 
-Defined in: [result.ts:456](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L456)
+Defined in: [result.ts:456](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L456)
 
 **This method is unsafe, and should only be used in a test environments**
 
@@ -75,7 +75,7 @@ Takes a `Result<T, E>` and returns a `T` when the result is an `Ok`, otherwise i
 
 > **\_unsafeUnwrapErr**(`config`?): `E`
 
-Defined in: [result.ts:472](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L472)
+Defined in: [result.ts:472](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L472)
 
 **This method is unsafe, and should only be used in a test environments**
 
@@ -102,7 +102,7 @@ otherwise it throws a custom object.
 
 > **\[iterator\]**(): `Generator`\<[`Result`](../wiki/Class.Result)\<`never`, `E`\>, `T`\>
 
-Defined in: [result.ts:484](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L484)
+Defined in: [result.ts:484](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L484)
 
 #### Returns
 
@@ -114,7 +114,7 @@ Defined in: [result.ts:484](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > **andThen**\<`X`, `Y`\>(`f`): [`Result`](../wiki/Class.Result)\<`X`, `E` \| `Y`\>
 
-Defined in: [result.ts:260](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L260)
+Defined in: [result.ts:260](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L260)
 
 Similar to `map` Except you must return a new `Result`.
 
@@ -147,7 +147,7 @@ The function to apply to the current value
 
 > **asyncAndThen**\<`X`, `Y`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`X`, `E` \| `Y`\>
 
-Defined in: [result.ts:320](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L320)
+Defined in: [result.ts:320](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L320)
 
 Similar to `map` Except you must return a new `Result`.
 
@@ -179,7 +179,7 @@ value
 
 > **asyncMap**\<`X`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`X`, `E`\>
 
-Defined in: [result.ts:336](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L336)
+Defined in: [result.ts:336](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L336)
 
 Maps a `Result<T, E>` to `ResultAsync<U, E>`
 by applying an async function to a contained `Ok` value, leaving an `Err`
@@ -207,7 +207,7 @@ An async function to apply an `OK` value
 
 > **finally**\<`X`, `Y`\>(`f`): `DisposableResult`\<`X`, `Y`\>
 
-Defined in: [result.ts:428](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L428)
+Defined in: [result.ts:428](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L428)
 
 This method is used to clean up and release any resources that the `Result`
 
@@ -235,7 +235,7 @@ The function that will be called to clean up the resources
 
 > **if**(`fCondition`): `object`
 
-Defined in: [result.ts:268](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L268)
+Defined in: [result.ts:268](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L268)
 
 #### Parameters
 
@@ -293,7 +293,7 @@ Defined in: [result.ts:268](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > **isErr**(): `boolean`
 
-Defined in: [result.ts:212](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L212)
+Defined in: [result.ts:212](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L212)
 
 Used to check if a `Result` is an `Err`
 
@@ -313,7 +313,7 @@ Used to check if a `Result` is an `Err`
 
 > **isOk**(): `boolean`
 
-Defined in: [result.ts:203](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L203)
+Defined in: [result.ts:203](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L203)
 
 Used to check if a `Result` is an `OK`
 
@@ -333,7 +333,7 @@ Used to check if a `Result` is an `OK`
 
 > **log**(`fn`): `this`
 
-Defined in: [result.ts:384](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L384)
+Defined in: [result.ts:384](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L384)
 
 Performs a side effect for the `Ok` or `Err` variant of `Result`.
 
@@ -357,7 +357,7 @@ the result of applying `f` or an `Err` untouched
 
 > **map**\<`X`\>(`f`): [`Result`](../wiki/Class.Result)\<`X`, `E`\>
 
-Defined in: [result.ts:224](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L224)
+Defined in: [result.ts:224](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L224)
 
 Maps a `Result<T, E>` to `Result<U, E>`
 by applying a function to a contained `Ok` value, leaving an `Err` value
@@ -387,7 +387,7 @@ the result of applying `f` or an `Err` untouched
 
 > **mapErr**\<`X`\>(`fn`): [`Result`](../wiki/Class.Result)\<`T`, `X`\>
 
-Defined in: [result.ts:242](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L242)
+Defined in: [result.ts:242](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L242)
 
 Maps a `Result<T, E>` to `Result<T, F>` by applying a function to a
 contained `Err` value, leaving an `Ok` value untouched.
@@ -415,7 +415,7 @@ handling an error.
 
 > **match**\<`A`, `B`\>(`fnOk`, `fnErr`): `A` \| `B`
 
-Defined in: [result.ts:370](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L370)
+Defined in: [result.ts:370](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L370)
 
 Given 2 functions (one for the `Ok` variant and one for the `Err` variant)
 execute the function that matches the `Result` variant.
@@ -452,7 +452,7 @@ with `match` both functions must have the same return type.
 
 > **orElse**\<`R`\>(`f`): [`Result`](../wiki/Class.Result)\<`T` \| `InferOkTypes`\<`R`\>, `InferErrTypes`\<`R`\>\>
 
-Defined in: [result.ts:299](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L299)
+Defined in: [result.ts:299](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L299)
 
 Takes an `Err` value and maps it to a `Result<T, SomeNewType>`.
 
@@ -481,7 +481,7 @@ untouched.
 
 > **safeUnwrap**(): `Generator`\<[`Result`](../wiki/Class.Result)\<`never`, `E`\>, `T`\>
 
-Defined in: [result.ts:495](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L495)
+Defined in: [result.ts:495](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L495)
 
 #### Returns
 
@@ -493,7 +493,7 @@ Defined in: [result.ts:495](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > **tap**(`fn`): `this`
 
-Defined in: [result.ts:398](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L398)
+Defined in: [result.ts:398](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L398)
 
 Performs a side effect for the `Ok` variant of `Result`.
 
@@ -517,7 +517,7 @@ the result of applying `f` or an `Err` untouched
 
 > **tapError**(`fn`): `this`
 
-Defined in: [result.ts:414](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L414)
+Defined in: [result.ts:414](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L414)
 
 Performs a side effect for the `Err` variant of `Result`.
 
@@ -541,7 +541,7 @@ the result of applying `f` or an `Ok` untouched
 
 > **unwrapOr**\<`A`\>(`defaultValue`): `T` \| `A`
 
-Defined in: [result.ts:349](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L349)
+Defined in: [result.ts:349](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L349)
 
 Unwrap the `Ok` value, or return the default if there is an `Err`
 
@@ -569,7 +569,7 @@ Unwrap the `Ok` value, or return the default if there is an `Err`
 
 > **unwrapOrThrow**(): `T`
 
-Defined in: [result.ts:440](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L440)
+Defined in: [result.ts:440](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L440)
 
 #### Returns
 
@@ -583,7 +583,7 @@ Defined in: [result.ts:440](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > `static` **combine**\<`T`\>(`resultList`): `CombineResults`\<`T`\>
 
-Defined in: [result.ts:150](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L150)
+Defined in: [result.ts:150](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L150)
 
 ##### Type Parameters
 
@@ -603,7 +603,7 @@ Defined in: [result.ts:150](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > `static` **combine**\<`T`\>(`resultList`): `CombineResults`\<`T`\>
 
-Defined in: [result.ts:156](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L156)
+Defined in: [result.ts:156](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L156)
 
 ##### Type Parameters
 
@@ -627,7 +627,7 @@ Defined in: [result.ts:156](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > `static` **combineWithAllErrors**\<`T`\>(`resultList`): `CombineResultsWithAllErrorsArray`\<`T`\>
 
-Defined in: [result.ts:168](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L168)
+Defined in: [result.ts:168](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L168)
 
 ##### Type Parameters
 
@@ -647,7 +647,7 @@ Defined in: [result.ts:168](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > `static` **combineWithAllErrors**\<`T`\>(`resultList`): `CombineResultsWithAllErrorsArray`\<`T`\>
 
-Defined in: [result.ts:174](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L174)
+Defined in: [result.ts:174](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L174)
 
 ##### Type Parameters
 
@@ -669,7 +669,7 @@ Defined in: [result.ts:174](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > `static` **err**\<`T`, `E`\>(`error`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:146](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L146)
+Defined in: [result.ts:146](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L146)
 
 #### Type Parameters
 
@@ -693,7 +693,7 @@ Defined in: [result.ts:146](https://github.com/inaiat/resultar/blob/4897de9753fe
 
 > `static` **fromThrowable**\<`Fn`, `E`\>(`fn`, `errorFn`?): (...`args`) => [`Result`](../wiki/Class.Result)\<`ReturnType`\<`Fn`\>, `E`\>
 
-Defined in: [result.ts:108](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L108)
+Defined in: [result.ts:108](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L108)
 
 Wraps a function with a try catch, creating a new function with the same
 arguments but returning `Ok` if successful, `Err` if the function throws
@@ -738,7 +738,7 @@ when an error is thrown, this will wrap the error result if provided
 
 > `static` **ok**\<`T`, `E`\>(`value`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:133](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L133)
+Defined in: [result.ts:133](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L133)
 
 Creates a new `Result` instance representing a successful operation.
 
@@ -768,7 +768,7 @@ A new `Result` instance with the provided value.
 
 > `static` **tryCatch**\<`T`, `E`\>(`fn`, `errorFn`?): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:86](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L86)
+Defined in: [result.ts:86](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L86)
 
 Creates a `Result` by running a function that might throw.
 If the function throws, the error will be caught and returned as an `Err`.
@@ -806,7 +806,7 @@ A `Result` containing either the function's return value or the caught error
 
 > `static` **unit**\<`E`\>(): [`Result`](../wiki/Class.Result)\<`undefined`, `E`\>
 
-Defined in: [result.ts:142](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L142)
+Defined in: [result.ts:142](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L142)
 
 Creates a new `Result` instance representing a successful operation with an undefined value.
 

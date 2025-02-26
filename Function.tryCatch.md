@@ -4,7 +4,7 @@
 
 > **tryCatch**\<`T`, `E`\>(`fn`, `errorFn`?): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:622](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L622)
+Defined in: [result.ts:622](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L622)
 
 Creates a `Result` by running a function that might throw.
 If the function throws, the error will be caught and returned as an `Err`.
