@@ -4,6 +4,8 @@
 
 > **safeTryAsync**\<`T`, `E`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
+Defined in: [result-async.ts:447](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result-async.ts#L447)
+
 ## Type Parameters
 
 • **T**
@@ -12,7 +14,9 @@
 
 ## Parameters
 
-• **body**
+### body
+
+() => `AsyncGenerator`\<[`Result`](../wiki/Class.Result)\<`never`, `E`\>, [`Result`](../wiki/Class.Result)\<`T`, `E`\>\>
 
 ## Returns
 
@@ -27,7 +31,3 @@ Use `safeTry` instead.
 `safeTry`
 
 This will be removed in the next major version.
-
-## Defined in
-
-[result-async.ts:380](https://github.com/inaiat/resultar/blob/1f9c2e476cb0851d013f37e3c134473733db254d/src/result-async.ts#L380)

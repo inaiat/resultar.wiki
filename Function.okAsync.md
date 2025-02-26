@@ -4,6 +4,8 @@
 
 > **okAsync**\<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
+Defined in: [result-async.ts:462](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result-async.ts#L462)
+
 Returns a ResultAsync instance that is immediately resolved with a Result.ok(value).
 
 ## Type Parameters
@@ -14,7 +16,9 @@ Returns a ResultAsync instance that is immediately resolved with a Result.ok(val
 
 ## Parameters
 
-• **value**: `T`
+### value
+
+`T`
 
 The value to be wrapped in a Result.ok.
 
@@ -23,7 +27,3 @@ The value to be wrapped in a Result.ok.
 [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
 A ResultAsync instance with the given value and error type E.
-
-## Defined in
-
-[result-async.ts:395](https://github.com/inaiat/resultar/blob/1f9c2e476cb0851d013f37e3c134473733db254d/src/result-async.ts#L395)

@@ -4,6 +4,8 @@
 
 > **err**\<`T`, `E`\>(`error`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
 
+Defined in: [result.ts:619](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result.ts#L619)
+
 ## Type Parameters
 
 • **T** = `never`
@@ -12,12 +14,10 @@
 
 ## Parameters
 
-• **error**: `E`
+### error
+
+`E`
 
 ## Returns
 
 [`Result`](../wiki/Class.Result)\<`T`, `E`\>
-
-## Defined in
-
-[result.ts:570](https://github.com/inaiat/resultar/blob/1f9c2e476cb0851d013f37e3c134473733db254d/src/result.ts#L570)

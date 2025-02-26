@@ -4,6 +4,8 @@
 
 > **errAsync**\<`T`, `E`\>(`error`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
+Defined in: [result-async.ts:463](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result-async.ts#L463)
+
 Returns a ResultAsync instance that is immediately resolved with a Result.err(error).
 
 ## Type Parameters
@@ -14,7 +16,9 @@ Returns a ResultAsync instance that is immediately resolved with a Result.err(er
 
 ## Parameters
 
-• **error**: `E`
+### error
+
+`E`
 
 The error to be wrapped in a Result.err.
 
@@ -23,7 +27,3 @@ The error to be wrapped in a Result.err.
 [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
 A ResultAsync instance with the given error and value type T.
-
-## Defined in
-
-[result-async.ts:396](https://github.com/inaiat/resultar/blob/1f9c2e476cb0851d013f37e3c134473733db254d/src/result-async.ts#L396)

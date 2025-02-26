@@ -4,6 +4,8 @@
 
 > **fromSafePromise**\<`T`, `E`\>(`promise`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
+Defined in: [result-async.ts:465](https://github.com/inaiat/resultar/blob/4897de9753fe809148a5be9d5871d1d73a8e4c30/src/result-async.ts#L465)
+
 Returns a ResultAsync instance that is resolved with a Result.ok(value) or Result.err(error)
 based on the provided promise.
 
@@ -15,7 +17,9 @@ based on the provided promise.
 
 ## Parameters
 
-• **promise**: `PromiseLike`\<`T`\>
+### promise
+
+`PromiseLike`\<`T`\>
 
 The promise to be wrapped in a ResultAsync.
 
@@ -24,7 +28,3 @@ The promise to be wrapped in a ResultAsync.
 [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
 A ResultAsync instance with the given promise and error type E.
-
-## Defined in
-
-[result-async.ts:398](https://github.com/inaiat/resultar/blob/1f9c2e476cb0851d013f37e3c134473733db254d/src/result-async.ts#L398)
