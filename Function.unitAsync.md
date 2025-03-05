@@ -4,7 +4,7 @@
 
 > **unitAsync**\<`E`\>(): [`ResultAsync`](../wiki/Class.ResultAsync)\<`undefined`, `E`\>
 
-Defined in: [result-async.ts:472](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result-async.ts#L472)
+Defined in: [result-async.ts:472](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L472)
 
 Returns a ResultAsync that is immediately resolved with a Result.ok(undefined) value.
 

@@ -4,7 +4,7 @@
 
 > **fromPromise**\<`T`, `E`\>(`promise`, `errorFn`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-Defined in: [result-async.ts:470](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result-async.ts#L470)
+Defined in: [result-async.ts:470](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L470)
 
 Returns a ResultAsync instance that is resolved with a Result.ok(value) or Result.err(error)
 based on the provided promise.

@@ -6,7 +6,7 @@
 
 > **ok**\<`T`, `E`\>(`value`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:626](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result.ts#L626)
+Defined in: [result.ts:626](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result.ts#L626)
 
 Creates a new `Result` instance representing a successful operation.
 
@@ -34,7 +34,7 @@ A new `Result` instance with the provided value.
 
 > **ok**\<`T`, `E`\>(`value`): [`Result`](../wiki/Class.Result)\<`void`, `E`\>
 
-Defined in: [result.ts:626](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result.ts#L626)
+Defined in: [result.ts:626](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result.ts#L626)
 
 Creates a new `Result` instance representing a successful operation.
 
