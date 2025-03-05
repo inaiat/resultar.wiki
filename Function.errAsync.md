@@ -2,28 +2,54 @@
 
 # Function: errAsync()
 
-> **errAsync**\<`T`, `E`\>(`error`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+## Call Signature
 
-Defined in: [result-async.ts:463](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result-async.ts#L463)
+> **errAsync**\<`T`, `E`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+
+Defined in: [result-async.ts:469](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result-async.ts#L469)
 
 Returns a ResultAsync instance that is immediately resolved with a Result.err(error).
 
-## Type Parameters
+### Type Parameters
 
 • **T** = `never`
 
 • **E** = `unknown`
 
-## Parameters
+### Parameters
 
-### error
+#### err
 
 `E`
 
-The error to be wrapped in a Result.err.
-
-## Returns
+### Returns
 
 [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+
+A ResultAsync instance with the given error and value type T.
+
+## Call Signature
+
+> **errAsync**\<`T`, `E`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `void`\>
+
+Defined in: [result-async.ts:469](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result-async.ts#L469)
+
+Returns a ResultAsync instance that is immediately resolved with a Result.err(error).
+
+### Type Parameters
+
+• **T** = `never`
+
+• **E** *extends* `void` = `void`
+
+### Parameters
+
+#### err
+
+`void`
+
+### Returns
+
+[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `void`\>
 
 A ResultAsync instance with the given error and value type T.

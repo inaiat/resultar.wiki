@@ -2,22 +2,68 @@
 
 # Function: err()
 
-> **err**\<`T`, `E`\>(`error`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
+## Call Signature
 
-Defined in: [result.ts:619](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result.ts#L619)
+> **err**\<`T`, `E`\>(`err`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
 
-## Type Parameters
+Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result.ts#L627)
+
+### Type Parameters
+
+• **T** = `never`
+
+• **E** *extends* `string` = `string`
+
+### Parameters
+
+#### err
+
+`E`
+
+### Returns
+
+[`Result`](../wiki/Class.Result)\<`T`, `E`\>
+
+## Call Signature
+
+> **err**\<`T`, `E`\>(`err`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
+
+Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result.ts#L627)
+
+### Type Parameters
 
 • **T** = `never`
 
 • **E** = `unknown`
 
-## Parameters
+### Parameters
 
-### error
+#### err
 
 `E`
 
-## Returns
+### Returns
 
 [`Result`](../wiki/Class.Result)\<`T`, `E`\>
+
+## Call Signature
+
+> **err**\<`T`, `E`\>(`err`): [`Result`](../wiki/Class.Result)\<`T`, `void`\>
+
+Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result.ts#L627)
+
+### Type Parameters
+
+• **T** = `never`
+
+• **E** *extends* `void` = `void`
+
+### Parameters
+
+#### err
+
+`void`
+
+### Returns
+
+[`Result`](../wiki/Class.Result)\<`T`, `void`\>

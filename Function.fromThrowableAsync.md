@@ -4,7 +4,7 @@
 
 > **fromThrowableAsync**\<`A`, `T`, `E`\>(`fn`, `errorFn`?): (...`args`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-Defined in: [result-async.ts:467](https://github.com/inaiat/resultar/blob/0be9e1f0b10f944d4579a2d885fb6a78ebe84044/src/result-async.ts#L467)
+Defined in: [result-async.ts:473](https://github.com/inaiat/resultar/blob/1e675570c6475b4c38b4c8260c72889fa9b750c5/src/result-async.ts#L473)
 
 Wraps a async function with a try catch, creating a new function with the same
 arguments but returning `Ok` if successful, `Err` if the function throws
