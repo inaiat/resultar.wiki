@@ -4,13 +4,17 @@
 
 > **safeTryAsync**\<`T`, `E`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-Defined in: [result-async.ts:453](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L453)
+Defined in: [result-async.ts:457](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L457)
 
 ## Type Parameters
 
-• **T**
+### T
 
-• **E**
+`T`
+
+### E
+
+`E`
 
 ## Parameters
 

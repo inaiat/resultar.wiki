@@ -5,19 +5,22 @@
 - [Result](../wiki/Class.Result)
 - [ResultAsync](../wiki/Class.ResultAsync)
 
+### Variables
+
+- [err](../wiki/Variable.err)
+- [errAsync](../wiki/Variable.errAsync)
+- [fromPromise](../wiki/Variable.fromPromise)
+- [fromSafePromise](../wiki/Variable.fromSafePromise)
+- [fromThrowable](../wiki/Variable.fromThrowable)
+- [fromThrowableAsync](../wiki/Variable.fromThrowableAsync)
+- [ok](../wiki/Variable.ok)
+- [okAsync](../wiki/Variable.okAsync)
+- [tryCatch](../wiki/Variable.tryCatch)
+- [tryCatchAsync](../wiki/Variable.tryCatchAsync)
+- [unit](../wiki/Variable.unit)
+- [unitAsync](../wiki/Variable.unitAsync)
+
 ### Functions
 
-- [err](../wiki/Function.err)
-- [errAsync](../wiki/Function.errAsync)
-- [fromPromise](../wiki/Function.fromPromise)
-- [fromSafePromise](../wiki/Function.fromSafePromise)
-- [fromThrowable](../wiki/Function.fromThrowable)
-- [fromThrowableAsync](../wiki/Function.fromThrowableAsync)
-- [ok](../wiki/Function.ok)
-- [okAsync](../wiki/Function.okAsync)
 - [safeTry](../wiki/Function.safeTry)
 - [safeTryAsync](../wiki/Function.safeTryAsync)
-- [tryCatch](../wiki/Function.tryCatch)
-- [tryCatchAsync](../wiki/Function.tryCatchAsync)
-- [unit](../wiki/Function.unit)
-- [unitAsync](../wiki/Function.unitAsync)

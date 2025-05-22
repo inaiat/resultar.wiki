@@ -2,7 +2,7 @@
 
 # Class: ResultAsync\<T, E\>
 
-Defined in: [result-async.ts:67](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L67)
+Defined in: [result-async.ts:67](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L67)
 
 Represents an asynchronous Result type that wraps a Promise of a Result<T, E>.
 This class provides a way to handle asynchronous operations that may succeed with a value of type T
@@ -42,11 +42,15 @@ The class includes methods for:
 
 ## Type Parameters
 
-• **T**
+### T
+
+`T`
 
 The type of the success value
 
-• **E**
+### E
+
+`E`
 
 The type of the error value
 
@@ -56,11 +60,11 @@ The type of the error value
 
 ## Constructors
 
-### new ResultAsync()
+### Constructor
 
-> **new ResultAsync**\<`T`, `E`\>(`res`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> **new ResultAsync**\<`T`, `E`\>(`res`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:223](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L223)
+Defined in: [result-async.ts:227](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L227)
 
 #### Parameters
 
@@ -70,7 +74,7 @@ Defined in: [result-async.ts:223](https://github.com/inaiat/resultar/blob/5caa9d
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 ## Methods
 
@@ -78,7 +82,7 @@ Defined in: [result-async.ts:223](https://github.com/inaiat/resultar/blob/5caa9d
 
 > **\[asyncIterator\]**(): `AsyncGenerator`\<[`Result`](../wiki/Class.Result)\<`never`, `E`\>, `T`\>
 
-Defined in: [result-async.ts:420](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L420)
+Defined in: [result-async.ts:424](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L424)
 
 #### Returns
 
@@ -90,13 +94,15 @@ Defined in: [result-async.ts:420](https://github.com/inaiat/resultar/blob/5caa9d
 
 #### Call Signature
 
-> **andThen**\<`R`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`InferOkTypes`\<`R`\>, `E` \| `InferErrTypes`\<`R`\>\>
+> **andThen**\<`R`\>(`f`): `ResultAsync`\<`InferOkTypes`\<`R`\>, `E` \| `InferErrTypes`\<`R`\>\>
 
-Defined in: [result-async.ts:258](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L258)
+Defined in: [result-async.ts:262](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L262)
 
 ##### Type Parameters
 
-• **R** *extends* [`Result`](../wiki/Class.Result)\<`unknown`, `unknown`\>
+###### R
+
+`R` *extends* [`Result`](../wiki/Class.Result)\<`unknown`, `unknown`\>
 
 ##### Parameters
 
@@ -106,17 +112,19 @@ Defined in: [result-async.ts:258](https://github.com/inaiat/resultar/blob/5caa9d
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`InferOkTypes`\<`R`\>, `E` \| `InferErrTypes`\<`R`\>\>
+`ResultAsync`\<`InferOkTypes`\<`R`\>, `E` \| `InferErrTypes`\<`R`\>\>
 
 #### Call Signature
 
-> **andThen**\<`R`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`InferAsyncOkTypes`\<`R`\>, `E` \| `InferAsyncErrTypes`\<`R`\>\>
+> **andThen**\<`R`\>(`f`): `ResultAsync`\<`InferAsyncOkTypes`\<`R`\>, `E` \| `InferAsyncErrTypes`\<`R`\>\>
 
-Defined in: [result-async.ts:261](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L261)
+Defined in: [result-async.ts:265](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L265)
 
 ##### Type Parameters
 
-• **R** *extends* [`ResultAsync`](../wiki/Class.ResultAsync)\<`unknown`, `unknown`\>
+###### R
+
+`R` *extends* `ResultAsync`\<`unknown`, `unknown`\>
 
 ##### Parameters
 
@@ -126,29 +134,33 @@ Defined in: [result-async.ts:261](https://github.com/inaiat/resultar/blob/5caa9d
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`InferAsyncOkTypes`\<`R`\>, `E` \| `InferAsyncErrTypes`\<`R`\>\>
+`ResultAsync`\<`InferAsyncOkTypes`\<`R`\>, `E` \| `InferAsyncErrTypes`\<`R`\>\>
 
 #### Call Signature
 
-> **andThen**\<`U`, `F`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`U`, `E` \| `F`\>
+> **andThen**\<`U`, `F`\>(`f`): `ResultAsync`\<`U`, `E` \| `F`\>
 
-Defined in: [result-async.ts:264](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L264)
+Defined in: [result-async.ts:268](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L268)
 
 ##### Type Parameters
 
-• **U**
+###### U
 
-• **F**
+`U`
+
+###### F
+
+`F`
 
 ##### Parameters
 
 ###### f
 
-(`t`) => [`Result`](../wiki/Class.Result)\<`U`, `F`\> \| [`ResultAsync`](../wiki/Class.ResultAsync)\<`U`, `F`\>
+(`t`) => [`Result`](../wiki/Class.Result)\<`U`, `F`\> \| `ResultAsync`\<`U`, `F`\>
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`U`, `E` \| `F`\>
+`ResultAsync`\<`U`, `E` \| `F`\>
 
 ***
 
@@ -156,7 +168,7 @@ Defined in: [result-async.ts:264](https://github.com/inaiat/resultar/blob/5caa9d
 
 > **finally**(`f`): `DisposableResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:405](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L405)
+Defined in: [result-async.ts:409](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L409)
 
 #### Parameters
 
@@ -174,7 +186,7 @@ Defined in: [result-async.ts:405](https://github.com/inaiat/resultar/blob/5caa9d
 
 > **if**(`fCondition`): `object`
 
-Defined in: [result-async.ts:281](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L281)
+Defined in: [result-async.ts:285](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L285)
 
 #### Parameters
 
@@ -192,15 +204,19 @@ Defined in: [result-async.ts:281](https://github.com/inaiat/resultar/blob/5caa9d
 
 ###### Type Parameters
 
-• **X1**
+###### X1
 
-• **Y1**
+`X1`
+
+###### Y1
+
+`Y1`
 
 ###### Parameters
 
 ###### fTrue
 
-(`t`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`X1`, `Y1`\>
+(`t`) => `ResultAsync`\<`X1`, `Y1`\>
 
 ###### Returns
 
@@ -208,31 +224,35 @@ Defined in: [result-async.ts:281](https://github.com/inaiat/resultar/blob/5caa9d
 
 ###### false()
 
-> **false**: \<`X2`, `Y2`\>(`fFalse`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`X1` \| `X2`, `E` \| `Y1` \| `Y2`\>
+> **false**: \<`X2`, `Y2`\>(`fFalse`) => `ResultAsync`\<`X1` \| `X2`, `E` \| `Y1` \| `Y2`\>
 
 ###### Type Parameters
 
-• **X2**
+###### X2
 
-• **Y2**
+`X2`
+
+###### Y2
+
+`Y2`
 
 ###### Parameters
 
 ###### fFalse
 
-(`t`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`X2`, `Y2`\>
+(`t`) => `ResultAsync`\<`X2`, `Y2`\>
 
 ###### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`X1` \| `X2`, `E` \| `Y1` \| `Y2`\>
+`ResultAsync`\<`X1` \| `X2`, `E` \| `Y1` \| `Y2`\>
 
 ***
 
 ### log()
 
-> **log**(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> **log**(`f`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:340](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L340)
+Defined in: [result-async.ts:344](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L344)
 
 Performs a side effect for the `Ok` variant of `ResultAsync`.
 This function can be used for control flow based on result values.
@@ -241,13 +261,13 @@ This function can be used for control flow based on result values.
 
 ##### f
 
-(`t`?, `e`?) => `void` \| `Promise`\<`void`\>
+(`t?`, `e?`) => `void` \| `Promise`\<`void`\>
 
 The function to call if the result is `Ok`
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 `self` if the result is `Err`, otherwise the result of `f`
 
@@ -255,13 +275,15 @@ The function to call if the result is `Ok`
 
 ### map()
 
-> **map**\<`X`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`X`, `E`\>
+> **map**\<`X`\>(`f`): `ResultAsync`\<`X`, `E`\>
 
-Defined in: [result-async.ts:244](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L244)
+Defined in: [result-async.ts:248](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L248)
 
 #### Type Parameters
 
-• **X**
+##### X
+
+`X`
 
 #### Parameters
 
@@ -271,19 +293,21 @@ Defined in: [result-async.ts:244](https://github.com/inaiat/resultar/blob/5caa9d
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`X`, `E`\>
+`ResultAsync`\<`X`, `E`\>
 
 ***
 
 ### mapErr()
 
-> **mapErr**\<`U`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `U`\>
+> **mapErr**\<`U`\>(`f`): `ResultAsync`\<`T`, `U`\>
 
-Defined in: [result-async.ts:234](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L234)
+Defined in: [result-async.ts:238](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L238)
 
 #### Type Parameters
 
-• **U**
+##### U
+
+`U`
 
 #### Parameters
 
@@ -293,7 +317,7 @@ Defined in: [result-async.ts:234](https://github.com/inaiat/resultar/blob/5caa9d
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `U`\>
+`ResultAsync`\<`T`, `U`\>
 
 ***
 
@@ -301,13 +325,17 @@ Defined in: [result-async.ts:234](https://github.com/inaiat/resultar/blob/5caa9d
 
 > **match**\<`A`, `B`\>(`ok`, `fnErr`): `Promise`\<`A` \| `B`\>
 
-Defined in: [result-async.ts:322](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L322)
+Defined in: [result-async.ts:326](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L326)
 
 #### Type Parameters
 
-• **A**
+##### A
 
-• **B** = `A`
+`A`
+
+##### B
+
+`B` = `A`
 
 #### Parameters
 
@@ -329,13 +357,15 @@ Defined in: [result-async.ts:322](https://github.com/inaiat/resultar/blob/5caa9d
 
 #### Call Signature
 
-> **orElse**\<`R`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T` \| `InferOkTypes`\<`R`\>, `InferErrTypes`\<`R`\>\>
+> **orElse**\<`R`\>(`f`): `ResultAsync`\<`T` \| `InferOkTypes`\<`R`\>, `InferErrTypes`\<`R`\>\>
 
-Defined in: [result-async.ts:301](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L301)
+Defined in: [result-async.ts:305](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L305)
 
 ##### Type Parameters
 
-• **R** *extends* [`Result`](../wiki/Class.Result)\<`unknown`, `unknown`\>
+###### R
+
+`R` *extends* [`Result`](../wiki/Class.Result)\<`unknown`, `unknown`\>
 
 ##### Parameters
 
@@ -345,17 +375,19 @@ Defined in: [result-async.ts:301](https://github.com/inaiat/resultar/blob/5caa9d
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T` \| `InferOkTypes`\<`R`\>, `InferErrTypes`\<`R`\>\>
+`ResultAsync`\<`T` \| `InferOkTypes`\<`R`\>, `InferErrTypes`\<`R`\>\>
 
 #### Call Signature
 
-> **orElse**\<`R`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T` \| `InferAsyncOkTypes`\<`R`\>, `InferAsyncErrTypes`\<`R`\>\>
+> **orElse**\<`R`\>(`f`): `ResultAsync`\<`T` \| `InferAsyncOkTypes`\<`R`\>, `InferAsyncErrTypes`\<`R`\>\>
 
-Defined in: [result-async.ts:304](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L304)
+Defined in: [result-async.ts:308](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L308)
 
 ##### Type Parameters
 
-• **R** *extends* [`ResultAsync`](../wiki/Class.ResultAsync)\<`unknown`, `unknown`\>
+###### R
+
+`R` *extends* `ResultAsync`\<`unknown`, `unknown`\>
 
 ##### Parameters
 
@@ -365,29 +397,33 @@ Defined in: [result-async.ts:304](https://github.com/inaiat/resultar/blob/5caa9d
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T` \| `InferAsyncOkTypes`\<`R`\>, `InferAsyncErrTypes`\<`R`\>\>
+`ResultAsync`\<`T` \| `InferAsyncOkTypes`\<`R`\>, `InferAsyncErrTypes`\<`R`\>\>
 
 #### Call Signature
 
-> **orElse**\<`U`, `A`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T` \| `U`, `A`\>
+> **orElse**\<`U`, `A`\>(`f`): `ResultAsync`\<`T` \| `U`, `A`\>
 
-Defined in: [result-async.ts:307](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L307)
+Defined in: [result-async.ts:311](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L311)
 
 ##### Type Parameters
 
-• **U**
+###### U
 
-• **A**
+`U`
+
+###### A
+
+`A`
 
 ##### Parameters
 
 ###### f
 
-(`e`) => [`Result`](../wiki/Class.Result)\<`U`, `A`\> \| [`ResultAsync`](../wiki/Class.ResultAsync)\<`U`, `A`\>
+(`e`) => [`Result`](../wiki/Class.Result)\<`U`, `A`\> \| `ResultAsync`\<`U`, `A`\>
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T` \| `U`, `A`\>
+`ResultAsync`\<`T` \| `U`, `A`\>
 
 ***
 
@@ -395,7 +431,7 @@ Defined in: [result-async.ts:307](https://github.com/inaiat/resultar/blob/5caa9d
 
 > **safeUnwrap**(): `AsyncGenerator`\<[`Result`](../wiki/Class.Result)\<`never`, `E`\>, `T`\>
 
-Defined in: [result-async.ts:442](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L442)
+Defined in: [result-async.ts:446](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L446)
 
 #### Returns
 
@@ -420,9 +456,9 @@ Emulates Rust's `?` operator in `safeTry`'s body. See also `safeTry`.
 
 ### tap()
 
-> **tap**(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> **tap**(`f`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:366](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L366)
+Defined in: [result-async.ts:370](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L370)
 
 Performs a side effect for the `Ok` variant of `ResultAsync`.
 This function can be used for control flow based on result values.
@@ -437,7 +473,7 @@ The function to call if the result is `Ok`
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 `self` if the result is `Err`, otherwise the result of `f`
 
@@ -445,9 +481,9 @@ The function to call if the result is `Ok`
 
 ### tapError()
 
-> **tapError**(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> **tapError**(`f`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:389](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L389)
+Defined in: [result-async.ts:393](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L393)
 
 Performs a side effect for the `Err` variant of `ResultAsync`.
 This function can be used for control flow based on result values.
@@ -462,7 +498,7 @@ The function to call if the result is `Err`
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 `self` if the result is `Ok`, otherwise the result of `f`
 
@@ -476,17 +512,21 @@ The function to call if the result is `Err`
 
 ### then()
 
-> **then**\<`A`, `B`\>(`successCallback`?, `failureCallback`?): `PromiseLike`\<`A` \| `B`\>
+> **then**\<`A`, `B`\>(`successCallback?`, `failureCallback?`): `PromiseLike`\<`A` \| `B`\>
 
-Defined in: [result-async.ts:227](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L227)
+Defined in: [result-async.ts:231](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L231)
 
 Attaches callbacks for the resolution and/or rejection of the Promise.
 
 #### Type Parameters
 
-• **A**
+##### A
 
-• **B**
+`A`
+
+##### B
+
+`B`
 
 #### Parameters
 
@@ -514,11 +554,13 @@ A Promise for the completion of which ever callback is executed.
 
 > **unwrapOr**\<`A`\>(`t`): `Promise`\<`T` \| `A`\>
 
-Defined in: [result-async.ts:326](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L326)
+Defined in: [result-async.ts:330](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L330)
 
 #### Type Parameters
 
-• **A**
+##### A
+
+`A`
 
 #### Parameters
 
@@ -536,7 +578,7 @@ Defined in: [result-async.ts:326](https://github.com/inaiat/resultar/blob/5caa9d
 
 > **unwrapOrThrow**(): `Promise`\<`T`\>
 
-Defined in: [result-async.ts:330](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L330)
+Defined in: [result-async.ts:334](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L334)
 
 #### Returns
 
@@ -550,11 +592,13 @@ Defined in: [result-async.ts:330](https://github.com/inaiat/resultar/blob/5caa9d
 
 > `static` **combine**\<`T`\>(`asyncResultList`): `CombineResultAsyncs`\<`T`\>
 
-Defined in: [result-async.ts:168](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L168)
+Defined in: [result-async.ts:172](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L172)
 
 ##### Type Parameters
 
-• **T** *extends* readonly \[[`ResultAsync`](../wiki/Class.ResultAsync)\<`unknown`, `unknown`\>, [`ResultAsync`](../wiki/Class.ResultAsync)\<`unknown`, `unknown`\>\]
+###### T
+
+`T` *extends* readonly \[`ResultAsync`\<`unknown`, `unknown`\>, `ResultAsync`\<`unknown`, `unknown`\>\]
 
 ##### Parameters
 
@@ -570,11 +614,13 @@ Defined in: [result-async.ts:168](https://github.com/inaiat/resultar/blob/5caa9d
 
 > `static` **combine**\<`T`\>(`asyncResultList`): `CombineResultAsyncs`\<`T`\>
 
-Defined in: [result-async.ts:171](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L171)
+Defined in: [result-async.ts:175](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L175)
 
 ##### Type Parameters
 
-• **T** *extends* readonly [`ResultAsync`](../wiki/Class.ResultAsync)\<`unknown`, `unknown`\>[]
+###### T
+
+`T` *extends* readonly `ResultAsync`\<`unknown`, `unknown`\>[]
 
 ##### Parameters
 
@@ -594,11 +640,13 @@ Defined in: [result-async.ts:171](https://github.com/inaiat/resultar/blob/5caa9d
 
 > `static` **combineWithAllErrors**\<`T`\>(`asyncResultList`): `CombineResultsWithAllErrorsArrayAsync`\<`T`\>
 
-Defined in: [result-async.ts:180](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L180)
+Defined in: [result-async.ts:184](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L184)
 
 ##### Type Parameters
 
-• **T** *extends* readonly \[[`ResultAsync`](../wiki/Class.ResultAsync)\<`unknown`, `unknown`\>, [`ResultAsync`](../wiki/Class.ResultAsync)\<`unknown`, `unknown`\>\]
+###### T
+
+`T` *extends* readonly \[`ResultAsync`\<`unknown`, `unknown`\>, `ResultAsync`\<`unknown`, `unknown`\>\]
 
 ##### Parameters
 
@@ -614,11 +662,13 @@ Defined in: [result-async.ts:180](https://github.com/inaiat/resultar/blob/5caa9d
 
 > `static` **combineWithAllErrors**\<`T`\>(`asyncResultList`): `CombineResultsWithAllErrorsArrayAsync`\<`T`\>
 
-Defined in: [result-async.ts:183](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L183)
+Defined in: [result-async.ts:187](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L187)
 
 ##### Type Parameters
 
-• **T** *extends* readonly [`ResultAsync`](../wiki/Class.ResultAsync)\<`unknown`, `unknown`\>[]
+###### T
+
+`T` *extends* readonly `ResultAsync`\<`unknown`, `unknown`\>[]
 
 ##### Parameters
 
@@ -636,17 +686,21 @@ Defined in: [result-async.ts:183](https://github.com/inaiat/resultar/blob/5caa9d
 
 #### Call Signature
 
-> `static` **errAsync**\<`T`, `E`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> `static` **errAsync**\<`T`, `E`\>(`err`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:96](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L96)
+Defined in: [result-async.ts:96](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L96)
 
 Returns a ResultAsync instance that is immediately resolved with a Result.err(error).
 
 ##### Type Parameters
 
-• **T** = `never`
+###### T
 
-• **E** = `unknown`
+`T` = `never`
+
+###### E
+
+`E` = `unknown`
 
 ##### Parameters
 
@@ -656,23 +710,27 @@ Returns a ResultAsync instance that is immediately resolved with a Result.err(er
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 A ResultAsync instance with the given error and value type T.
 
 #### Call Signature
 
-> `static` **errAsync**\<`T`, `E`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `void`\>
+> `static` **errAsync**\<`T`, `E`\>(`err`): `ResultAsync`\<`T`, `void`\>
 
-Defined in: [result-async.ts:98](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L98)
+Defined in: [result-async.ts:98](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L98)
 
 Returns a ResultAsync instance that is immediately resolved with a Result.err(error).
 
 ##### Type Parameters
 
-• **T** = `never`
+###### T
 
-• **E** *extends* `void` = `void`
+`T` = `never`
+
+###### E
+
+`E` *extends* `void` = `void`
 
 ##### Parameters
 
@@ -682,7 +740,7 @@ Returns a ResultAsync instance that is immediately resolved with a Result.err(er
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `void`\>
+`ResultAsync`\<`T`, `void`\>
 
 A ResultAsync instance with the given error and value type T.
 
@@ -690,18 +748,22 @@ A ResultAsync instance with the given error and value type T.
 
 ### fromPromise()
 
-> `static` **fromPromise**\<`T`, `E`\>(`promise`, `errorFn`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> `static` **fromPromise**\<`T`, `E`\>(`promise`, `errorFn`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:159](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L159)
+Defined in: [result-async.ts:163](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L163)
 
 Returns a ResultAsync instance that is resolved with a Result.ok(value) or Result.err(error)
 based on the provided promise.
 
 #### Type Parameters
 
-• **T**
+##### T
 
-• **E**
+`T`
+
+##### E
+
+`E`
 
 #### Parameters
 
@@ -719,7 +781,7 @@ A function that transforms the error from the promise into the error type E.
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 A ResultAsync instance with the given promise and error type E.
 
@@ -727,18 +789,22 @@ A ResultAsync instance with the given promise and error type E.
 
 ### fromSafePromise()
 
-> `static` **fromSafePromise**\<`T`, `E`\>(`promise`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> `static` **fromSafePromise**\<`T`, `E`\>(`promise`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:143](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L143)
+Defined in: [result-async.ts:147](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L147)
 
 Returns a ResultAsync instance that is resolved with a Result.ok(value) or Result.err(error)
 based on the provided promise.
 
 #### Type Parameters
 
-• **T**
+##### T
 
-• **E** = `never`
+`T`
+
+##### E
+
+`E` = `never`
 
 #### Parameters
 
@@ -750,7 +816,7 @@ The promise to be wrapped in a ResultAsync.
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 A ResultAsync instance with the given promise and error type E.
 
@@ -758,20 +824,26 @@ A ResultAsync instance with the given promise and error type E.
 
 ### fromThrowable()
 
-> `static` **fromThrowable**\<`A`, `T`, `E`\>(`fn`, `errorFn`?): (...`args`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> `static` **fromThrowable**\<`A`, `T`, `E`\>(`fn`, `errorFn?`): (...`args`) => `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:203](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L203)
+Defined in: [result-async.ts:207](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L207)
 
 Wraps a async function with a try catch, creating a new function with the same
 arguments but returning `Ok` if successful, `Err` if the function throws
 
 #### Type Parameters
 
-• **A** *extends* readonly `any`[]
+##### A
 
-• **T**
+`A` *extends* readonly `any`[]
 
-• **E**
+##### T
+
+`T`
+
+##### E
+
+`E`
 
 #### Parameters
 
@@ -789,9 +861,9 @@ when an error is thrown, this will wrap the error result if provided
 
 #### Returns
 
-`Function`
-
 a new function that returns a `ResultAsync`
+
+> (...`args`): `ResultAsync`\<`T`, `E`\>
 
 ##### Parameters
 
@@ -801,7 +873,7 @@ a new function that returns a `ResultAsync`
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 ***
 
@@ -809,17 +881,21 @@ a new function that returns a `ResultAsync`
 
 #### Call Signature
 
-> `static` **okAsync**\<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> `static` **okAsync**\<`T`, `E`\>(`value`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:74](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L74)
+Defined in: [result-async.ts:74](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L74)
 
 Returns a ResultAsync instance that is immediately resolved with a Result.ok(value).
 
 ##### Type Parameters
 
-• **T**
+###### T
 
-• **E** = `never`
+`T`
+
+###### E
+
+`E` = `never`
 
 ##### Parameters
 
@@ -831,23 +907,27 @@ The value to be wrapped in a Result.ok.
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 A ResultAsync instance with the given value and error type E.
 
 #### Call Signature
 
-> `static` **okAsync**\<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>
+> `static` **okAsync**\<`T`, `E`\>(`value`): `ResultAsync`\<`void`, `E`\>
 
-Defined in: [result-async.ts:76](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L76)
+Defined in: [result-async.ts:76](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L76)
 
 Returns a ResultAsync instance that is immediately resolved with a Result.ok(value).
 
 ##### Type Parameters
 
-• **T** *extends* `void` = `void`
+###### T
 
-• **E** = `never`
+`T` *extends* `void` = `void`
+
+###### E
+
+`E` = `never`
 
 ##### Parameters
 
@@ -859,7 +939,7 @@ The value to be wrapped in a Result.ok.
 
 ##### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>
+`ResultAsync`\<`void`, `E`\>
 
 A ResultAsync instance with the given value and error type E.
 
@@ -867,25 +947,29 @@ A ResultAsync instance with the given value and error type E.
 
 ### tryCatch()
 
-> `static` **tryCatch**\<`T`, `E`\>(`fn`, `errorFn`?): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+> `static` **tryCatch**\<`T`, `E`\>(`fn`, `errorFn?`): `ResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:124](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L124)
+Defined in: [result-async.ts:124](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L124)
 
 Creates a ResultAsync from a Promise, catching any errors that occur during its execution.
 
 #### Type Parameters
 
-• **T**
+##### T
 
-• **E**
+`T`
+
+##### E
+
+`E`
 
 #### Parameters
 
 ##### fn
 
-`Promise`\<`T`\>
+The Promise or a function returning a Promise to be wrapped in a ResultAsync.
 
-The Promise to be wrapped in a ResultAsync.
+`Promise`\<`T`\> | () => `Promise`\<`T`\>
 
 ##### errorFn?
 
@@ -896,7 +980,7 @@ Optional function to transform the caught error into a specific error type.
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+`ResultAsync`\<`T`, `E`\>
 
 A ResultAsync that will resolve to Ok with the promise's value if successful,
          or Err with either the transformed error (if errorFn is provided) or the original error.
@@ -918,18 +1002,20 @@ const result = ResultAsync.tryCatch(
 
 ### unitAsync()
 
-> `static` **unitAsync**\<`E`\>(): [`ResultAsync`](../wiki/Class.ResultAsync)\<`undefined`, `E`\>
+> `static` **unitAsync**\<`E`\>(): `ResultAsync`\<`undefined`, `E`\>
 
-Defined in: [result-async.ts:86](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result-async.ts#L86)
+Defined in: [result-async.ts:86](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L86)
 
 Returns a ResultAsync that is immediately resolved with a Result.ok(undefined) value.
 
 #### Type Parameters
 
-• **E** = `never`
+##### E
+
+`E` = `never`
 
 #### Returns
 
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`undefined`, `E`\>
+`ResultAsync`\<`undefined`, `E`\>
 
 A ResultAsync instance with undefined as the value type and E as the error type.
