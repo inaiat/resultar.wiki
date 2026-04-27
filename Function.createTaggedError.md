@@ -4,7 +4,7 @@
 
 > **createTaggedError**\<`Tag`, `MessageTemplate`, `Base`\>(`options`): [`TaggedErrorClass`](../wiki/TypeAlias.TaggedErrorClass)\<`Tag`, `MessageTemplate`, `Base`\>
 
-Defined in: [tagged-error.ts:301](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/tagged-error.ts#L301)
+Defined in: [tagged-error.ts:301](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/tagged-error.ts#L301)
 
 ## Type Parameters
 
