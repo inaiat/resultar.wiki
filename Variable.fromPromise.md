@@ -1,10 +1,10 @@
 [resultar](../wiki/Home) / fromPromise
 
-# Variable: fromPromise()
+# Variable: fromPromise
 
 > `const` **fromPromise**: \<`T`, `E`\>(`promise`, `errorFn`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\> = `ResultAsync.fromPromise`
 
-Defined in: [result-async.ts:474](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L474)
+Defined in: [result-async.ts:735](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result-async.ts#L735)
 
 Returns a ResultAsync instance that is resolved with a Result.ok(value) or Result.err(error)
 based on the provided promise.

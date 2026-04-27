@@ -1,10 +1,10 @@
 [resultar](../wiki/Home) / okAsync
 
-# Variable: okAsync()
+# Variable: okAsync
 
-> `const` **okAsync**: \{\<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>; \<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>; \} = `ResultAsync.okAsync`
+> `const` **okAsync**: \{\<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>; \<`E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>; \} = `ResultAsync.okAsync`
 
-Defined in: [result-async.ts:472](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L472)
+Defined in: [result-async.ts:733](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result-async.ts#L733)
 
 ## Call Signature
 
@@ -38,15 +38,11 @@ A ResultAsync instance with the given value and error type E.
 
 ## Call Signature
 
-> \<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>
+> \<`E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>
 
 Returns a ResultAsync instance that is immediately resolved with a Result.ok(value).
 
 ### Type Parameters
-
-#### T
-
-`T` *extends* `void` = `void`
 
 #### E
 

@@ -4,15 +4,19 @@
 
 ## Call Signature
 
-> **err**\<`T`, `E`\>(`err`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
+> **err**\<`T`, `E`\>(`err`): [`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `E`\>
 
-Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result.ts#L627)
+Defined in: [result.ts:850](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result.ts#L850)
 
 ### Type Parameters
 
-• **T** = `never`
+#### T
 
-• **E** *extends* `string` = `string`
+`T` = `never`
+
+#### E
+
+`E` *extends* `string` = `string`
 
 ### Parameters
 
@@ -22,19 +26,23 @@ Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/5caa9df4ac13
 
 ### Returns
 
-[`Result`](../wiki/Class.Result)\<`T`, `E`\>
+[`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `E`\>
 
 ## Call Signature
 
-> **err**\<`T`, `E`\>(`err`): [`Result`](../wiki/Class.Result)\<`T`, `E`\>
+> **err**\<`T`, `E`\>(`err`): [`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `E`\>
 
-Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result.ts#L627)
+Defined in: [result.ts:851](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result.ts#L851)
 
 ### Type Parameters
 
-• **T** = `never`
+#### T
 
-• **E** = `unknown`
+`T` = `never`
+
+#### E
+
+`E` = `unknown`
 
 ### Parameters
 
@@ -44,19 +52,19 @@ Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/5caa9df4ac13
 
 ### Returns
 
-[`Result`](../wiki/Class.Result)\<`T`, `E`\>
+[`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `E`\>
 
 ## Call Signature
 
-> **err**\<`T`, `E`\>(`err`): [`Result`](../wiki/Class.Result)\<`T`, `void`\>
+> **err**\<`T`\>(`err`): [`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `void`\>
 
-Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result.ts#L627)
+Defined in: [result.ts:852](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result.ts#L852)
 
 ### Type Parameters
 
-• **T** = `never`
+#### T
 
-• **E** *extends* `void` = `void`
+`T` = `never`
 
 ### Parameters
 
@@ -66,4 +74,4 @@ Defined in: [result.ts:627](https://github.com/inaiat/resultar/blob/5caa9df4ac13
 
 ### Returns
 
-[`Result`](../wiki/Class.Result)\<`T`, `void`\>
+[`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `void`\>

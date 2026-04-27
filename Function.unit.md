@@ -2,18 +2,16 @@
 
 # Function: unit()
 
-> **unit**\<`E`\>(): [`Result`](../wiki/Class.Result)\<`undefined`, `E`\>
+> **unit**\<`E`\>(): [`OkResult`](../wiki/Interface.OkResult)\<`undefined`, `E`\>
 
-Defined in: [result.ts:629](https://github.com/inaiat/resultar/blob/5caa9df4ac131a038a8cf00ddf06f3184ee68ed1/src/result.ts#L629)
-
-Creates a new `Result` instance representing a successful operation with an undefined value.
+Defined in: [result.ts:858](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result.ts#L858)
 
 ## Type Parameters
 
-• **E** = `never`
+### E
+
+`E` = `never`
 
 ## Returns
 
-[`Result`](../wiki/Class.Result)\<`undefined`, `E`\>
-
-A new `Result` instance with an undefined value.
+[`OkResult`](../wiki/Interface.OkResult)\<`undefined`, `E`\>

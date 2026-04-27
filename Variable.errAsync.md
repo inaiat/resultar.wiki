@@ -1,10 +1,10 @@
 [resultar](../wiki/Home) / errAsync
 
-# Variable: errAsync()
+# Variable: errAsync
 
-> `const` **errAsync**: \{\<`T`, `E`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>; \<`T`, `E`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `void`\>; \} = `ResultAsync.errAsync`
+> `const` **errAsync**: \{\<`T`, `E`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>; \<`T`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `void`\>; \} = `ResultAsync.errAsync`
 
-Defined in: [result-async.ts:473](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L473)
+Defined in: [result-async.ts:734](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result-async.ts#L734)
 
 ## Call Signature
 
@@ -36,7 +36,7 @@ A ResultAsync instance with the given error and value type T.
 
 ## Call Signature
 
-> \<`T`, `E`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `void`\>
+> \<`T`\>(`err`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `void`\>
 
 Returns a ResultAsync instance that is immediately resolved with a Result.err(error).
 
@@ -45,10 +45,6 @@ Returns a ResultAsync instance that is immediately resolved with a Result.err(er
 #### T
 
 `T` = `never`
-
-#### E
-
-`E` *extends* `void` = `void`
 
 ### Parameters
 

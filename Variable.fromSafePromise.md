@@ -1,10 +1,10 @@
 [resultar](../wiki/Home) / fromSafePromise
 
-# Variable: fromSafePromise()
+# Variable: fromSafePromise
 
 > `const` **fromSafePromise**: \<`T`, `E`\>(`promise`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\> = `ResultAsync.fromSafePromise`
 
-Defined in: [result-async.ts:475](https://github.com/inaiat/resultar/blob/3071e0b7d2974a529b8e46f5e415ad8d07136a6e/src/result-async.ts#L475)
+Defined in: [result-async.ts:736](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result-async.ts#L736)
 
 Returns a ResultAsync instance that is resolved with a Result.ok(value) or Result.err(error)
 based on the provided promise.
