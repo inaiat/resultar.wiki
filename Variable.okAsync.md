@@ -4,7 +4,7 @@
 
 > `const` **okAsync**: \{\<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>; \<`E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>; \} = `ResultAsync.okAsync`
 
-Defined in: [result-async.ts:733](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result-async.ts#L733)
+Defined in: [result-async.ts:733](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/result-async.ts#L733)
 
 ## Call Signature
 

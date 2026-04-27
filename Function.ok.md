@@ -6,7 +6,7 @@
 
 > **ok**\<`T`, `E`\>(`value`): [`OkResult`](../wiki/Interface.OkResult)\<`T`, `E`\>
 
-Defined in: [result.ts:844](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result.ts#L844)
+Defined in: [result.ts:844](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/result.ts#L844)
 
 ### Type Parameters
 
@@ -32,7 +32,7 @@ Defined in: [result.ts:844](https://github.com/inaiat/resultar/blob/7e7e85d030aa
 
 > **ok**\<`E`\>(`value`): [`OkResult`](../wiki/Interface.OkResult)\<`void`, `E`\>
 
-Defined in: [result.ts:845](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result.ts#L845)
+Defined in: [result.ts:845](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/result.ts#L845)
 
 ### Type Parameters
 

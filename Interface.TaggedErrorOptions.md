@@ -2,7 +2,7 @@
 
 # Interface: TaggedErrorOptions\<Tag, MessageTemplate, Base\>
 
-Defined in: [tagged-error.ts:121](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/tagged-error.ts#L121)
+Defined in: [tagged-error.ts:121](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/tagged-error.ts#L121)
 
 ## Type Parameters
 
@@ -24,7 +24,7 @@ Defined in: [tagged-error.ts:121](https://github.com/inaiat/resultar/blob/7e7e85
 
 > `readonly` `optional` **extends?**: `ErrorBaseConstructor`\<`Base`\>
 
-Defined in: [tagged-error.ts:126](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/tagged-error.ts#L126)
+Defined in: [tagged-error.ts:126](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/tagged-error.ts#L126)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [tagged-error.ts:126](https://github.com/inaiat/resultar/blob/7e7e85
 
 > `readonly` `optional` **message?**: `MessageTemplate`
 
-Defined in: [tagged-error.ts:127](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/tagged-error.ts#L127)
+Defined in: [tagged-error.ts:127](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/tagged-error.ts#L127)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [tagged-error.ts:127](https://github.com/inaiat/resultar/blob/7e7e85
 
 > `readonly` **name**: `Tag`
 
-Defined in: [tagged-error.ts:128](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/tagged-error.ts#L128)
+Defined in: [tagged-error.ts:128](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/tagged-error.ts#L128)

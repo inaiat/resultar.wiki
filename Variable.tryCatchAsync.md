@@ -4,7 +4,7 @@
 
 > `const` **tryCatchAsync**: \{\<`T`\>(`fn`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `unknown`\>; \<`T`, `E`\>(`fn`, `errorFn`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>; \} = `ResultAsync.tryCatch`
 
-Defined in: [result-async.ts:739](https://github.com/inaiat/resultar/blob/7e7e85d030aa9516e9cb5373ae8d3e4ec3fccc4b/src/result-async.ts#L739)
+Defined in: [result-async.ts:739](https://github.com/inaiat/resultar/blob/e0d22be45788e11516c17bd49da8f49033aa17f7/src/result-async.ts#L739)
 
 ## Call Signature
 
