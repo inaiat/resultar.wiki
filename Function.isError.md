@@ -6,7 +6,7 @@
 
 > **isError**(`value`): `value is Error`
 
-Defined in: [tagged-error.ts:195](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/tagged-error.ts#L195)
+Defined in: [tagged-error.ts:195](https://github.com/inaiat/resultar/blob/7deb856e1391085a1b6f4fbec2f9f7874a7b48c1/src/tagged-error.ts#L195)
 
 ### Parameters
 
@@ -22,7 +22,7 @@ Defined in: [tagged-error.ts:195](https://github.com/inaiat/resultar/blob/679103
 
 > **isError**\<`Value`\>(`value`): `value is Extract<Value, Error>`
 
-Defined in: [tagged-error.ts:196](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/tagged-error.ts#L196)
+Defined in: [tagged-error.ts:196](https://github.com/inaiat/resultar/blob/7deb856e1391085a1b6f4fbec2f9f7874a7b48c1/src/tagged-error.ts#L196)
 
 ### Type Parameters
 
