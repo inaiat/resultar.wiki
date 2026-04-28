@@ -4,7 +4,7 @@
 
 > **unit**\<`E`\>(): [`OkResult`](../wiki/Interface.OkResult)\<`undefined`, `E`\>
 
-Defined in: [result.ts:858](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L858)
+Defined in: [result.ts:880](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L880)
 
 ## Type Parameters
 

@@ -2,20 +2,6 @@
 
 # Variable: unitAsync
 
-> `const` **unitAsync**: \<`E`\>() => [`ResultAsync`](../wiki/Class.ResultAsync)\<`undefined`, `E`\> = `ResultAsync.unitAsync`
+> `const` **unitAsync**: *typeof* [`unitAsync`](../wiki/Class.ResultAsync#unitasync) = `ResultAsync.unitAsync`
 
-Defined in: [result-async.ts:737](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result-async.ts#L737)
-
-Returns a ResultAsync that is immediately resolved with a Result.ok(undefined) value.
-
-## Type Parameters
-
-### E
-
-`E` = `never`
-
-## Returns
-
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`undefined`, `E`\>
-
-A ResultAsync instance with undefined as the value type and E as the error type.
+Defined in: [result-async.ts:706](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result-async.ts#L706)

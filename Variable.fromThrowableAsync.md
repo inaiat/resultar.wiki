@@ -2,43 +2,6 @@
 
 # Variable: fromThrowableAsync
 
-> `const` **fromThrowableAsync**: \<`A`, `T`, `E`\>(`fn`, `errorFn?`) => (...`args`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\> = `ResultAsync.fromThrowable`
+> `const` **fromThrowableAsync**: *typeof* [`fromThrowable`](../wiki/Class.ResultAsync#fromthrowable) = `ResultAsync.fromThrowable`
 
-Defined in: [result-async.ts:738](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result-async.ts#L738)
-
-Wraps a async function with a try catch, creating a new function with the same
-arguments but returning `Ok` if successful, `Err` if the function throws
-
-## Type Parameters
-
-### A
-
-`A` *extends* readonly `unknown`[]
-
-### T
-
-`T`
-
-### E
-
-`E`
-
-## Parameters
-
-### fn
-
-(...`args`) => `Promise`\<`T`\>
-
-function to wrap with ok on success or err on failure
-
-### errorFn?
-
-(`err`) => `E`
-
-when an error is thrown, this will wrap the error result if provided
-
-## Returns
-
-a new function that returns a `ResultAsync`
-
-(...`args`) => [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
+Defined in: [result-async.ts:707](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result-async.ts#L707)

@@ -2,6 +2,8 @@
 
 ## Classes
 
+- [DisposableResult](../wiki/Class.DisposableResult)
+- [DisposableResultAsync](../wiki/Class.DisposableResultAsync)
 - [ResultAsync](../wiki/Class.ResultAsync)
 
 ## Interfaces
@@ -43,5 +45,4 @@
 - [matchErrorPartial](../wiki/Function.matchErrorPartial)
 - [ok](../wiki/Function.ok)
 - [safeTry](../wiki/Function.safeTry)
-- [~~safeTryAsync~~](../wiki/Function.safeTryAsync)
 - [unit](../wiki/Function.unit)

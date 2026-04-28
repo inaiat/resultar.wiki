@@ -4,7 +4,7 @@
 
 > **StrictResultAsync**\<`T`, `E`\> = [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-Defined in: [result-async.ts:710](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result-async.ts#L710)
+Defined in: [result-async.ts:700](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result-async.ts#L700)
 
 ## Type Parameters
 

@@ -6,7 +6,7 @@
 
 > **safeTry**\<`T`, `E`\>(`body`): [`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:796](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L796)
+Defined in: [result.ts:818](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L818)
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.
@@ -44,7 +44,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 > **safeTry**\<`YieldErr`, `GeneratorReturnResult`\>(`body`): [`Result`](../wiki/TypeAlias.Result)\<`InferOkTypes`\<`GeneratorReturnResult`\>, `InferErrTypes`\<`YieldErr`\> \| `InferErrTypes`\<`GeneratorReturnResult`\>\>
 
-Defined in: [result.ts:797](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L797)
+Defined in: [result.ts:819](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L819)
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.
@@ -82,7 +82,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 > **safeTry**\<`T`, `E`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-Defined in: [result.ts:819](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L819)
+Defined in: [result.ts:841](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L841)
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.
@@ -107,8 +107,8 @@ See `/tests/safeTry.test.ts` for examples.
 
 () => `AsyncGenerator`\<[`Result`](../wiki/TypeAlias.Result)\<`never`, `E`\>, [`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\>\>
 
-What is evaluated. In body, `yield* result.safeUnwrap()` and
-`yield* resultAsync.safeUnwrap()` work as Rust's `result?` expression.
+What is evaluated. In body, `yield* result.safeUnwrap()`,
+`yield* result`, and `yield* resultAsync` work as Rust's `result?` expression.
 
 ### Returns
 
@@ -120,7 +120,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 > **safeTry**\<`YieldErr`, `GeneratorReturnResult`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`InferOkTypes`\<`GeneratorReturnResult`\>, `InferErrTypes`\<`YieldErr`\> \| `InferErrTypes`\<`GeneratorReturnResult`\>\>
 
-Defined in: [result.ts:822](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L822)
+Defined in: [result.ts:844](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L844)
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.

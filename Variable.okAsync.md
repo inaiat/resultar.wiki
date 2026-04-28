@@ -2,62 +2,6 @@
 
 # Variable: okAsync
 
-> `const` **okAsync**: \{\<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>; \<`E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>; \} = `ResultAsync.okAsync`
+> `const` **okAsync**: *typeof* [`okAsync`](../wiki/Class.ResultAsync#okasync) = `ResultAsync.okAsync`
 
-Defined in: [result-async.ts:733](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result-async.ts#L733)
-
-## Call Signature
-
-> \<`T`, `E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
-
-Returns a ResultAsync instance that is immediately resolved with a Result.ok(value).
-
-### Type Parameters
-
-#### T
-
-`T`
-
-#### E
-
-`E` = `never`
-
-### Parameters
-
-#### value
-
-`T`
-
-The value to be wrapped in a Result.ok.
-
-### Returns
-
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
-
-A ResultAsync instance with the given value and error type E.
-
-## Call Signature
-
-> \<`E`\>(`value`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>
-
-Returns a ResultAsync instance that is immediately resolved with a Result.ok(value).
-
-### Type Parameters
-
-#### E
-
-`E` = `never`
-
-### Parameters
-
-#### value
-
-`void`
-
-The value to be wrapped in a Result.ok.
-
-### Returns
-
-[`ResultAsync`](../wiki/Class.ResultAsync)\<`void`, `E`\>
-
-A ResultAsync instance with the given value and error type E.
+Defined in: [result-async.ts:702](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result-async.ts#L702)

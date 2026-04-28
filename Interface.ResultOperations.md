@@ -2,7 +2,7 @@
 
 # Interface: ResultOperations\<T, E\>
 
-Defined in: [result.ts:107](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L107)
+Defined in: [result.ts:105](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L105)
 
 ## Extended by
 
@@ -25,7 +25,7 @@ Defined in: [result.ts:107](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **\_unsafeUnwrap**(`config?`): `T`
 
-Defined in: [result.ts:111](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L111)
+Defined in: [result.ts:109](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L109)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [result.ts:111](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **\_unsafeUnwrapErr**(`config?`): `E`
 
-Defined in: [result.ts:112](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L112)
+Defined in: [result.ts:110](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L110)
 
 #### Parameters
 
@@ -61,7 +61,7 @@ Defined in: [result.ts:112](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **\[iterator\]**(): `Generator`\<[`Result`](../wiki/TypeAlias.Result)\<`never`, `E`\>, `T`\>
 
-Defined in: [result.ts:159](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L159)
+Defined in: [result.ts:157](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L157)
 
 #### Returns
 
@@ -73,7 +73,7 @@ Defined in: [result.ts:159](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **andThen**\<`X`, `Y`\>(`f`): [`Result`](../wiki/TypeAlias.Result)\<`X`, `E` \| `Y`\>
 
-Defined in: [result.ts:120](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L120)
+Defined in: [result.ts:118](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L118)
 
 #### Type Parameters
 
@@ -101,7 +101,7 @@ Defined in: [result.ts:120](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **asyncAndThen**\<`X`, `Y`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`X`, `E` \| `Y`\>
 
-Defined in: [result.ts:139](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L139)
+Defined in: [result.ts:137](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L137)
 
 #### Type Parameters
 
@@ -129,7 +129,7 @@ Defined in: [result.ts:139](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **asyncMap**\<`X`\>(`f`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`X`, `E`\>
 
-Defined in: [result.ts:140](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L140)
+Defined in: [result.ts:138](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L138)
 
 #### Type Parameters
 
@@ -153,7 +153,7 @@ Defined in: [result.ts:140](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **catchTag**\<`Tag`, `R`\>(`tag`, `f`): [`Result`](../wiki/TypeAlias.Result)\<`T` \| `InferOkTypes`\<`R`\>, `Exclude`\<`E`, \{ `_tag`: `Tag`; \}\> \| `InferErrTypes`\<`R`\>\>
 
-Defined in: [result.ts:129](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L129)
+Defined in: [result.ts:127](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L127)
 
 #### Type Parameters
 
@@ -185,7 +185,7 @@ Defined in: [result.ts:129](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **catchTags**\<`Handlers`\>(`handlers`): [`Result`](../wiki/TypeAlias.Result)\<`T` \| `InferOkTypes`\<`CatchTagHandlerResult`\<`Handlers`\>\>, `Exclude`\<`E`, \{ `_tag`: keyof `Handlers` & `string`; \}\> \| `InferErrTypes`\<`CatchTagHandlerResult`\<`Handlers`\>\>\>
 
-Defined in: [result.ts:133](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L133)
+Defined in: [result.ts:131](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L131)
 
 #### Type Parameters
 
@@ -211,7 +211,7 @@ Defined in: [result.ts:133](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **filterOrElse**\<`U`, `F`\>(`predicate`, `onFalse`): [`Result`](../wiki/TypeAlias.Result)\<`U`, `E` \| `F`\>
 
-Defined in: [result.ts:114](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L114)
+Defined in: [result.ts:112](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L112)
 
 ##### Type Parameters
 
@@ -241,7 +241,7 @@ Defined in: [result.ts:114](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **filterOrElse**\<`F`\>(`predicate`, `onFalse`): [`Result`](../wiki/TypeAlias.Result)\<`T`, `E` \| `F`\>
 
-Defined in: [result.ts:118](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L118)
+Defined in: [result.ts:116](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L116)
 
 ##### Type Parameters
 
@@ -265,39 +265,11 @@ Defined in: [result.ts:118](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 ***
 
-### finally()
-
-> **finally**\<`X`, `Y`\>(`f`): `DisposableResult`\<`X`, `Y`\>
-
-Defined in: [result.ts:157](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L157)
-
-#### Type Parameters
-
-##### X
-
-`X` = `T`
-
-##### Y
-
-`Y` = `E`
-
-#### Parameters
-
-##### f
-
-(`value`, `error`) => `void`
-
-#### Returns
-
-`DisposableResult`\<`X`, `Y`\>
-
-***
-
 ### if()
 
 > **if**(`fCondition`): `object`
 
-Defined in: [result.ts:121](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L121)
+Defined in: [result.ts:119](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L119)
 
 #### Parameters
 
@@ -363,7 +335,7 @@ Defined in: [result.ts:121](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **isErr**(): `this is ErrResult<T, E>`
 
-Defined in: [result.ts:109](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L109)
+Defined in: [result.ts:107](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L107)
 
 #### Returns
 
@@ -375,7 +347,7 @@ Defined in: [result.ts:109](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **isOk**(): `this is OkResult<T, E>`
 
-Defined in: [result.ts:108](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L108)
+Defined in: [result.ts:106](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L106)
 
 #### Returns
 
@@ -387,7 +359,7 @@ Defined in: [result.ts:108](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **log**(`fn`): `this`
 
-Defined in: [result.ts:154](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L154)
+Defined in: [result.ts:152](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L152)
 
 #### Parameters
 
@@ -405,7 +377,7 @@ Defined in: [result.ts:154](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **map**\<`X`\>(`f`): [`Result`](../wiki/TypeAlias.Result)\<`X`, `E`\>
 
-Defined in: [result.ts:113](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L113)
+Defined in: [result.ts:111](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L111)
 
 #### Type Parameters
 
@@ -429,7 +401,7 @@ Defined in: [result.ts:113](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **mapErr**\<`X`\>(`fn`): [`Result`](../wiki/TypeAlias.Result)\<`T`, `X`\>
 
-Defined in: [result.ts:119](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L119)
+Defined in: [result.ts:117](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L117)
 
 #### Type Parameters
 
@@ -453,7 +425,7 @@ Defined in: [result.ts:119](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **match**\<`A`, `B`\>(`fnOk`, `fnErr`): `A` \| `B`
 
-Defined in: [result.ts:141](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L141)
+Defined in: [result.ts:139](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L139)
 
 #### Type Parameters
 
@@ -485,7 +457,7 @@ Defined in: [result.ts:141](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **matchTags**\<`A`, `Handlers`\>(`fnOk`, `handlers`): `A` \| `MatchTagHandlerResult`\<`Handlers`\>
 
-Defined in: [result.ts:142](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L142)
+Defined in: [result.ts:140](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L140)
 
 #### Type Parameters
 
@@ -517,7 +489,7 @@ Defined in: [result.ts:142](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **matchTagsPartial**\<`A`, `B`, `Handlers`\>(`fnOk`, `handlers`, `fallback`): `A` \| `B` \| `MatchTagHandlerResult`\<`Handlers`\>
 
-Defined in: [result.ts:146](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L146)
+Defined in: [result.ts:144](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L144)
 
 #### Type Parameters
 
@@ -557,7 +529,7 @@ Defined in: [result.ts:146](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **orElse**\<`R`\>(`f`): [`Result`](../wiki/TypeAlias.Result)\<`T` \| `InferOkTypes`\<`R`\>, `InferErrTypes`\<`R`\>\>
 
-Defined in: [result.ts:126](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L126)
+Defined in: [result.ts:124](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L124)
 
 #### Type Parameters
 
@@ -583,7 +555,7 @@ Defined in: [result.ts:126](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **pipe**\<`A`\>(`ab`): `A`
 
-Defined in: [result.ts:151](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L151)
+Defined in: [result.ts:149](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L149)
 
 ##### Type Parameters
 
@@ -605,7 +577,7 @@ Defined in: [result.ts:151](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **pipe**\<`A`, `B`\>(`ab`, `bc`): `B`
 
-Defined in: [result.ts:152](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L152)
+Defined in: [result.ts:150](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L150)
 
 ##### Type Parameters
 
@@ -635,7 +607,7 @@ Defined in: [result.ts:152](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **pipe**\<`A`, `B`, `C`\>(`ab`, `bc`, `cd`): `C`
 
-Defined in: [result.ts:153](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L153)
+Defined in: [result.ts:151](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L151)
 
 ##### Type Parameters
 
@@ -675,7 +647,7 @@ Defined in: [result.ts:153](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **safeUnwrap**(): `Generator`\<[`Result`](../wiki/TypeAlias.Result)\<`never`, `E`\>, `T`\>
 
-Defined in: [result.ts:160](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L160)
+Defined in: [result.ts:158](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L158)
 
 #### Returns
 
@@ -687,7 +659,7 @@ Defined in: [result.ts:160](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **tap**(`fn`): `this`
 
-Defined in: [result.ts:155](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L155)
+Defined in: [result.ts:153](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L153)
 
 #### Parameters
 
@@ -705,7 +677,7 @@ Defined in: [result.ts:155](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **tapError**(`fn`): `this`
 
-Defined in: [result.ts:156](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L156)
+Defined in: [result.ts:154](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L154)
 
 #### Parameters
 
@@ -719,11 +691,29 @@ Defined in: [result.ts:156](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 ***
 
+### toDisposable()
+
+> **toDisposable**(`f`): [`DisposableResult`](../wiki/Class.DisposableResult)\<`T`, `E`\>
+
+Defined in: [result.ts:155](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L155)
+
+#### Parameters
+
+##### f
+
+`ResultFinalizer`\<`T`, `E`\>
+
+#### Returns
+
+[`DisposableResult`](../wiki/Class.DisposableResult)\<`T`, `E`\>
+
+***
+
 ### unwrapOr()
 
 > **unwrapOr**\<`A`\>(`defaultValue`): `T` \| `A`
 
-Defined in: [result.ts:110](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L110)
+Defined in: [result.ts:108](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L108)
 
 #### Type Parameters
 
@@ -747,7 +737,7 @@ Defined in: [result.ts:110](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **unwrapOrThrow**(): `T`
 
-Defined in: [result.ts:158](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L158)
+Defined in: [result.ts:156](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L156)
 
 #### Returns
 

@@ -2,30 +2,6 @@
 
 # Variable: tryCatch
 
-> `const` **tryCatch**: \<`T`, `E`\>(`fn`, `errorFn?`) => [`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\> = `Result.tryCatch`
+> `const` **tryCatch**: *typeof* `Result.tryCatch` = `Result.tryCatch`
 
-Defined in: [result.ts:862](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L862)
-
-## Type Parameters
-
-### T
-
-`T`
-
-### E
-
-`E`
-
-## Parameters
-
-### fn
-
-() => `Exclude`\<`T`, `Promise`\<`unknown`\>\>
-
-### errorFn?
-
-(`e`) => `E`
-
-## Returns
-
-[`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\>
+Defined in: [result.ts:884](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L884)

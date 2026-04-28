@@ -6,7 +6,7 @@
 
 > **err**\<`T`, `E`\>(`err`): [`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `E`\>
 
-Defined in: [result.ts:850](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L850)
+Defined in: [result.ts:872](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L872)
 
 ### Type Parameters
 
@@ -32,7 +32,7 @@ Defined in: [result.ts:850](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **err**\<`T`, `E`\>(`err`): [`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `E`\>
 
-Defined in: [result.ts:851](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L851)
+Defined in: [result.ts:873](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L873)
 
 ### Type Parameters
 
@@ -58,7 +58,7 @@ Defined in: [result.ts:851](https://github.com/inaiat/resultar/blob/be56a8ae1728
 
 > **err**\<`T`\>(`err`): [`ErrResult`](../wiki/Interface.ErrResult)\<`T`, `void`\>
 
-Defined in: [result.ts:852](https://github.com/inaiat/resultar/blob/be56a8ae17285d45b06534fa9fa218f1da9d306f/src/result.ts#L852)
+Defined in: [result.ts:874](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L874)
 
 ### Type Parameters
 

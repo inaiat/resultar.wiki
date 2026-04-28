@@ -2,14 +2,20 @@
 
 # Class: DisposableResult\<T, E\>
 
+Defined in: [result.ts:751](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L751)
+
 A `Disposable` is an object that has a `dispose` method that can be used to
 clean up resources.
 
-## Type parameters
+## Type Parameters
 
-• **T**
+### T
 
-• **E**
+`T`
+
+### E
+
+`E`
 
 ## Implements
 
@@ -18,109 +24,87 @@ clean up resources.
 
 ## Constructors
 
-### new DisposableResult(result, finalizer)
+### Constructor
 
-> **new DisposableResult**\<`T`, `E`\>(`result`, `finalizer`): [`DisposableResult`](../wiki/Class.DisposableResult)\<`T`, `E`\>
+> **new DisposableResult**\<`T`, `E`\>(`result`, `finalizer`): `DisposableResult`\<`T`, `E`\>
+
+Defined in: [result.ts:756](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L756)
 
 #### Parameters
 
-• **result**: `Resultable`\<`T`, `E`\>
+##### result
 
-• **finalizer**
+[`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\>
+
+##### finalizer
+
+`ResultFinalizer`\<`T`, `E`\>
 
 #### Returns
 
-[`DisposableResult`](../wiki/Class.DisposableResult)\<`T`, `E`\>
-
-#### Source
-
-[result.ts:393](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L393)
+`DisposableResult`\<`T`, `E`\>
 
 ## Properties
 
-### finalizer()
-
-> **`private`** **`readonly`** **finalizer**: (`value`, `error`) => `void`
-
-#### Parameters
-
-• **value**: `T`
-
-• **error**: `E`
-
-#### Returns
-
-`void`
-
-#### Source
-
-[result.ts:394](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L394)
-
-***
-
 ### result
 
-> **`readonly`** **result**: `Resultable`\<`T`, `E`\>
+> `readonly` **result**: [`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\>
 
-#### Source
-
-[result.ts:393](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L393)
+Defined in: [result.ts:754](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L754)
 
 ## Accessors
 
 ### error
 
-> **`get`** **error**(): `E`
+#### Get Signature
 
-#### Returns
+> **get** **error**(): `E`
+
+Defined in: [result.ts:765](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L765)
+
+##### Returns
 
 `E`
 
-#### Source
+#### Implementation of
 
-[result.ts:400](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L400)
+`Resultable.error`
 
 ***
 
 ### value
 
-> **`get`** **value**(): `T`
+#### Get Signature
 
-#### Returns
+> **get** **value**(): `T`
+
+Defined in: [result.ts:761](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L761)
+
+##### Returns
 
 `T`
 
-#### Source
+#### Implementation of
 
-[result.ts:396](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L396)
+`Resultable.value`
 
 ## Methods
 
-### `[dispose]`()
-
-> **[dispose]**(): `void`
-
-#### Returns
-
-`void`
-
-#### Implementation of
-
-`Disposable.[dispose]`
-
-#### Source
-
-[result.ts:424](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L424)
-
-***
-
 ### \_unsafeUnwrap()
 
-> **\_unsafeUnwrap**(`config`?): `T`
+> **\_unsafeUnwrap**(`config?`): `T`
+
+Defined in: [result.ts:769](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L769)
+
+**This method is unsafe, and should only be used in a test environments**
+
+Takes a `Result<T, E>` and returns a `T` when the result is an `Ok`, otherwise it throws a custom object.
 
 #### Parameters
 
-• **config?**: `ErrorConfig`
+##### config?
+
+`ErrorConfig`
 
 #### Returns
 
@@ -130,19 +114,24 @@ clean up resources.
 
 `Resultable._unsafeUnwrap`
 
-#### Source
-
-[result.ts:404](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L404)
-
 ***
 
 ### \_unsafeUnwrapErr()
 
-> **\_unsafeUnwrapErr**(`config`?): `E`
+> **\_unsafeUnwrapErr**(`config?`): `E`
+
+Defined in: [result.ts:773](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L773)
+
+**This method is unsafe, and should only be used in a test environments**
+
+takes a `Result<T, E>` and returns a `E` when the result is an `Err`,
+otherwise it throws a custom object.
 
 #### Parameters
 
-• **config?**: `ErrorConfig`
+##### config?
+
+`ErrorConfig`
 
 #### Returns
 
@@ -152,9 +141,21 @@ clean up resources.
 
 `Resultable._unsafeUnwrapErr`
 
-#### Source
+***
 
-[result.ts:408](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L408)
+### \[dispose\]()
+
+> **\[dispose\]**(): `void`
+
+Defined in: [result.ts:789](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L789)
+
+#### Returns
+
+`void`
+
+#### Implementation of
+
+`Disposable.[dispose]`
 
 ***
 
@@ -162,17 +163,19 @@ clean up resources.
 
 > **isErr**(): `boolean`
 
+Defined in: [result.ts:781](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L781)
+
+Used to check if a `Result` is an `Err`
+
 #### Returns
 
 `boolean`
 
+`true` if the result is an `Err` variant of Result
+
 #### Implementation of
 
 `Resultable.isErr`
-
-#### Source
-
-[result.ts:416](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L416)
 
 ***
 
@@ -180,17 +183,19 @@ clean up resources.
 
 > **isOk**(): `boolean`
 
+Defined in: [result.ts:777](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L777)
+
+Used to check if a `Result` is an `OK`
+
 #### Returns
 
 `boolean`
 
+`true` if the result is an `OK` variant of Result
+
 #### Implementation of
 
 `Resultable.isOk`
-
-#### Source
-
-[result.ts:412](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L412)
 
 ***
 
@@ -198,13 +203,21 @@ clean up resources.
 
 > **unwrapOr**\<`A`\>(`defaultValue`): `T` \| `A`
 
-#### Type parameters
+Defined in: [result.ts:785](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L785)
 
-• **A**
+Unwrap the `Ok` value, or return the default if there is an `Err`
+
+#### Type Parameters
+
+##### A
+
+`A`
 
 #### Parameters
 
-• **defaultValue**: `A`
+##### defaultValue
+
+`A`
 
 #### Returns
 
@@ -213,7 +226,3 @@ clean up resources.
 #### Implementation of
 
 `Resultable.unwrapOr`
-
-#### Source
-
-[result.ts:420](https://github.com/inaiat/resultar/blob/3eebd1d3875783ff1f972f8bfac9d810a18d479e/src/result.ts#L420)
