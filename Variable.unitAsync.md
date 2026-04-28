@@ -4,4 +4,4 @@
 
 > `const` **unitAsync**: *typeof* [`unitAsync`](../wiki/Class.ResultAsync#unitasync) = `ResultAsync.unitAsync`
 
-Defined in: [result-async.ts:706](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/result-async.ts#L706)
+Defined in: [result-async.ts:706](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result-async.ts#L706)

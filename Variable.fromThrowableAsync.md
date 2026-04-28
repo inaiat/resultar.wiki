@@ -4,4 +4,4 @@
 
 > `const` **fromThrowableAsync**: *typeof* [`fromThrowable`](../wiki/Class.ResultAsync#fromthrowable) = `ResultAsync.fromThrowable`
 
-Defined in: [result-async.ts:707](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/result-async.ts#L707)
+Defined in: [result-async.ts:707](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result-async.ts#L707)

@@ -2,7 +2,7 @@
 
 # Class: DisposableResultAsync\<T, E\>
 
-Defined in: [result-async.ts:69](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/result-async.ts#L69)
+Defined in: [result-async.ts:69](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result-async.ts#L69)
 
 ## Type Parameters
 
@@ -25,7 +25,7 @@ Defined in: [result-async.ts:69](https://github.com/inaiat/resultar/blob/0a8866a
 
 > **new DisposableResultAsync**\<`T`, `E`\>(`res`, `finalizer`): `DisposableResultAsync`\<`T`, `E`\>
 
-Defined in: [result-async.ts:74](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/result-async.ts#L74)
+Defined in: [result-async.ts:74](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result-async.ts#L74)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [result-async.ts:74](https://github.com/inaiat/resultar/blob/0a8866a
 
 > **\[asyncDispose\]**(): `Promise`\<`void`\>
 
-Defined in: [result-async.ts:86](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/result-async.ts#L86)
+Defined in: [result-async.ts:86](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result-async.ts#L86)
 
 #### Returns
 
@@ -63,7 +63,7 @@ Defined in: [result-async.ts:86](https://github.com/inaiat/resultar/blob/0a8866a
 
 > **then**\<`A`, `B`\>(`successCallback?`, `failureCallback?`): `PromiseLike`\<`A` \| `B`\>
 
-Defined in: [result-async.ts:79](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/result-async.ts#L79)
+Defined in: [result-async.ts:79](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result-async.ts#L79)
 
 Attaches callbacks for the resolution and/or rejection of the Promise.
 

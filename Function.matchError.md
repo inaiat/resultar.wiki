@@ -4,7 +4,7 @@
 
 > **matchError**\<`ErrorType`, `ReturnType`\>(`error`, `handlers`): `ReturnType`
 
-Defined in: [tagged-error.ts:378](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/tagged-error.ts#L378)
+Defined in: [tagged-error.ts:378](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/tagged-error.ts#L378)
 
 ## Type Parameters
 

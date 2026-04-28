@@ -4,7 +4,7 @@
 
 > **TaggedErrorClass**\<`Tag`, `MessageTemplate`, `Base`\> = [`TaggedErrorInstance`](../wiki/TypeAlias.TaggedErrorInstance)\<`Tag`, `MessageTemplate`, `Base`\>
 
-Defined in: [tagged-error.ts:144](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/tagged-error.ts#L144)
+Defined in: [tagged-error.ts:144](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/tagged-error.ts#L144)
 
 ## Type Parameters
 
@@ -38,7 +38,7 @@ Defined in: [tagged-error.ts:144](https://github.com/inaiat/resultar/blob/0a8866
 
 > `readonly` **tag**: `Tag`
 
-Defined in: [tagged-error.ts:152](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/tagged-error.ts#L152)
+Defined in: [tagged-error.ts:152](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/tagged-error.ts#L152)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Defined in: [tagged-error.ts:152](https://github.com/inaiat/resultar/blob/0a8866
 
 > **err**\<`This`\>(`this`, ...`args`): [`ErrResult`](../wiki/Interface.ErrResult)\<`never`, `ErrorClassInstance`\<`This`\>\>
 
-Defined in: [tagged-error.ts:153](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/tagged-error.ts#L153)
+Defined in: [tagged-error.ts:153](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/tagged-error.ts#L153)
 
 #### Type Parameters
 
@@ -74,7 +74,7 @@ Defined in: [tagged-error.ts:153](https://github.com/inaiat/resultar/blob/0a8866
 
 > **is**(`value`): `value is TaggedErrorInstance<Tag, MessageTemplate, Base>`
 
-Defined in: [tagged-error.ts:157](https://github.com/inaiat/resultar/blob/0a8866a43c2343a361127302b50fb385187195cc/src/tagged-error.ts#L157)
+Defined in: [tagged-error.ts:157](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/tagged-error.ts#L157)
 
 #### Parameters
 
