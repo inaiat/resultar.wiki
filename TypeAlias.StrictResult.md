@@ -4,7 +4,7 @@
 
 > **StrictResult**\<`T`, `E`\> = [`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:170](https://github.com/inaiat/resultar/blob/b80764e9bc5bbe9f9a63a0462dadf4d923759ed9/src/result.ts#L170)
+Defined in: [result.ts:170](https://github.com/inaiat/resultar/blob/fbd7c700ba43339fdbb3d5fda6d9ddec0a4a54aa/src/result.ts#L170)
 
 ## Type Parameters
 
