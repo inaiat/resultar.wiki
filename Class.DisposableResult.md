@@ -2,7 +2,7 @@
 
 # Class: DisposableResult\<T, E\>
 
-Defined in: [result.ts:751](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L751)
+Defined in: [result.ts:751](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L751)
 
 A `Disposable` is an object that has a `dispose` method that can be used to
 clean up resources.
@@ -28,7 +28,7 @@ clean up resources.
 
 > **new DisposableResult**\<`T`, `E`\>(`result`, `finalizer`): `DisposableResult`\<`T`, `E`\>
 
-Defined in: [result.ts:756](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L756)
+Defined in: [result.ts:756](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L756)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [result.ts:756](https://github.com/inaiat/resultar/blob/18979f2855a0
 
 > `readonly` **result**: [`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:754](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L754)
+Defined in: [result.ts:754](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L754)
 
 ## Accessors
 
@@ -60,7 +60,7 @@ Defined in: [result.ts:754](https://github.com/inaiat/resultar/blob/18979f2855a0
 
 > **get** **error**(): `E`
 
-Defined in: [result.ts:765](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L765)
+Defined in: [result.ts:765](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L765)
 
 ##### Returns
 
@@ -78,7 +78,7 @@ Defined in: [result.ts:765](https://github.com/inaiat/resultar/blob/18979f2855a0
 
 > **get** **value**(): `T`
 
-Defined in: [result.ts:761](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L761)
+Defined in: [result.ts:761](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L761)
 
 ##### Returns
 
@@ -94,7 +94,7 @@ Defined in: [result.ts:761](https://github.com/inaiat/resultar/blob/18979f2855a0
 
 > **\_unsafeUnwrap**(`config?`): `T`
 
-Defined in: [result.ts:769](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L769)
+Defined in: [result.ts:769](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L769)
 
 **This method is unsafe, and should only be used in a test environments**
 
@@ -120,7 +120,7 @@ Takes a `Result<T, E>` and returns a `T` when the result is an `Ok`, otherwise i
 
 > **\_unsafeUnwrapErr**(`config?`): `E`
 
-Defined in: [result.ts:773](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L773)
+Defined in: [result.ts:773](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L773)
 
 **This method is unsafe, and should only be used in a test environments**
 
@@ -147,7 +147,7 @@ otherwise it throws a custom object.
 
 > **\[dispose\]**(): `void`
 
-Defined in: [result.ts:789](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L789)
+Defined in: [result.ts:789](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L789)
 
 #### Returns
 
@@ -163,7 +163,7 @@ Defined in: [result.ts:789](https://github.com/inaiat/resultar/blob/18979f2855a0
 
 > **isErr**(): `boolean`
 
-Defined in: [result.ts:781](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L781)
+Defined in: [result.ts:781](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L781)
 
 Used to check if a `Result` is an `Err`
 
@@ -183,7 +183,7 @@ Used to check if a `Result` is an `Err`
 
 > **isOk**(): `boolean`
 
-Defined in: [result.ts:777](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L777)
+Defined in: [result.ts:777](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L777)
 
 Used to check if a `Result` is an `OK`
 
@@ -203,7 +203,7 @@ Used to check if a `Result` is an `OK`
 
 > **unwrapOr**\<`A`\>(`defaultValue`): `T` \| `A`
 
-Defined in: [result.ts:785](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L785)
+Defined in: [result.ts:785](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L785)
 
 Unwrap the `Ok` value, or return the default if there is an `Err`
 

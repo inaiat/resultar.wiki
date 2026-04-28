@@ -6,7 +6,7 @@
 
 > **safeTry**\<`T`, `E`\>(`body`): [`Result`](../wiki/TypeAlias.Result)\<`T`, `E`\>
 
-Defined in: [result.ts:818](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L818)
+Defined in: [result.ts:818](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L818)
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.
@@ -44,7 +44,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 > **safeTry**\<`YieldErr`, `GeneratorReturnResult`\>(`body`): [`Result`](../wiki/TypeAlias.Result)\<`InferOkTypes`\<`GeneratorReturnResult`\>, `InferErrTypes`\<`YieldErr`\> \| `InferErrTypes`\<`GeneratorReturnResult`\>\>
 
-Defined in: [result.ts:819](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L819)
+Defined in: [result.ts:819](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L819)
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.
@@ -82,7 +82,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 > **safeTry**\<`T`, `E`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`T`, `E`\>
 
-Defined in: [result.ts:841](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L841)
+Defined in: [result.ts:841](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L841)
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.
@@ -120,7 +120,7 @@ The first occurence of either an yielded Err or a returned Result.
 
 > **safeTry**\<`YieldErr`, `GeneratorReturnResult`\>(`body`): [`ResultAsync`](../wiki/Class.ResultAsync)\<`InferOkTypes`\<`GeneratorReturnResult`\>, `InferErrTypes`\<`YieldErr`\> \| `InferErrTypes`\<`GeneratorReturnResult`\>\>
 
-Defined in: [result.ts:844](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L844)
+Defined in: [result.ts:844](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L844)
 
 Evaluates the given generator to a Result returned or an Err yielded from it,
 whichever comes first.

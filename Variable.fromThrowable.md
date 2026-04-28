@@ -4,4 +4,4 @@
 
 > `const` **fromThrowable**: *typeof* `Result.fromThrowable` = `Result.fromThrowable`
 
-Defined in: [result.ts:879](https://github.com/inaiat/resultar/blob/18979f2855a07a0c2f61e77945835498d9f2a247/src/result.ts#L879)
+Defined in: [result.ts:879](https://github.com/inaiat/resultar/blob/6791033d4d52a585f17984edf94ab7edb9a059bb/src/result.ts#L879)
